@@ -1,0 +1,136 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+nav{
+     background:rgba(253, 253, 251, 0.918); 
+     height: 80px;
+     width: 100%;
+}
+.enlace{
+position: absolute;
+padding: 20px 50px;
+
+}
+.logo{
+    height: 40px;
+}
+nav ul{
+float: right;
+margin-right: 20px;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+nav ul li a{
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+li a.active, li a:hover{
+    background:rgba(35, 158, 180, 0.918); 
+    transition:  .5s;
+}
+.checkbtn{
+    font-size: 30px;
+    color: #fff;
+    float: right;
+    line-height: 80px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none;
+}
+#check{
+    display: none;
+}
+ 
+body {background-color:rgb(253, 253, 253); }
+header{
+    display: flex;
+    height: 70px;
+    background-color: rgba(251, 253, 253, 0.966); 
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+}
+
+.caja1{
+    background-color: rgba(93, 190, 228, 0.918);
+    width: 433px;
+    height: 100px;
+    float: left;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.caja2{
+    background-color: rgba(93, 190, 228, 0.918);
+    width: 433px;
+    align-items: center;
+    height: 100px;
+    float: left;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.caja3{
+    background-color: rgba(93, 190, 228, 0.918);
+    width: 483px;
+    height: 100px;
+    float: left;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+.icono{
+    background-repeat: no-repeat;
+    background-position: left center;
+    padding-left: 60px;
+    background-size: 30px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.icono1{
+background-image: url(../fotos/Icono1.png);
+}
+.icono2{
+background-image: url(../fotos/icono2.png) ;
+}
+.icono3{
+background-image: url(../fotos/Icono3.png);
+}
+.encabezado{
+    
+    text-align: left;
+    font-family: fantasy;
+}
+.barra p {
+    margin: 0;
+    color: #fff;
+}
+.agregar-carrito{
+    color:rgba(30, 95, 156, 0.918); 
+    font-size: 15px;
+    text-align: right;
+    float: right;
+    line-height: 20px;
+    margin-right: 20px;
+    cursor: pointer;
+
+}
+.color{
+    color:rgba(252, 0, 0, 0.918); 
+   
+}
+.caja4{
+    background-color:  rgba(183, 224, 240, 0.918);
+    width: 1350px;
+    height: 100px;
+    float: left;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}

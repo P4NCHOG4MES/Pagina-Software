@@ -1,0 +1,50 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+    background-image: url(../imgutil/b4.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 0px;
+    text-align: justify;
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 0px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 88px;
+    margin-left: 275px;
+    margin-right: -300px;
+}
+
+.display-3 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.lead {
+    text-align: justify;
+    color: #555;
+    font-size: 1.25rem;
+}
+
+hr.my-2 {
+    border-color: #ddd;
+}
+
+.card:hover {
+    transform: scale(1.02);
+    transition: transform 0.3s ease-in-out;
+}

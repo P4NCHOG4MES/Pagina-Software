@@ -1,0 +1,283 @@
+body {
+    font-family: 'Trebuchet MS';
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+/* Panel ajustable de color azul arriba y abajo sincronizados*/
+header {
+    background-color: #002B5B;
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    font-family: 'Trebuchet MS';
+    position: flex;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+}
+
+header .logo {
+    height: 70px;
+    margin-right: 15px;
+    border-radius: 10px;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 700;
+}
+/*PARA MEJORAR EL MENU*/
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 15px;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background-color: #00509E;
+}
+
+.container {
+    padding: 30px;
+}
+/*Las letras de bienvenido a auto drive arriba y abajo*/
+section h2 {
+    color: #000000;
+    margin-bottom: 25px;
+    text-align: center;
+    font-family: 'Trebuchet MS';
+
+}
+
+section p {
+    line-height: 1.8;
+    text-align: center;
+    font-family: 'Trebuchet MS';
+}
+
+.carousel {
+    position: relative;
+    max-width: 100%;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.carousel-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-item {
+    min-width: 100%;
+}
+
+.carousel-item img {
+    width: 100%;
+    display: block;
+}
+
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.carousel-button.prev {
+    left: 10px;
+}
+
+.carousel-button.next {
+    right: 10px;
+}
+
+.highlights {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.highlight-card {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: calc(33% - 40px);
+}
+
+.highlight-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.highlight-card img {
+    width: 100%;
+    border-bottom: 1px solid #ccc;
+}
+
+.highlight-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.highlight-info h3 {
+    margin: 10px 0;
+    color: #002B5B;
+}
+
+.highlight-link {
+    display: inline-block;
+    margin-top: 10px;
+    color: #002B5B;
+    text-decoration: none;
+    border: 1px solid #002B5B;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.highlight-link:hover {
+    background-color: #002B5B;
+    color: white;
+}
+
+#modelos {
+    text-align: center;
+    margin: 40px 0;
+}
+
+#modelos .card {
+    display: inline-block;
+    margin: 10px;
+}
+
+#modelos img {
+    width: 100px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+#modelos img:hover {
+    transform: scale(1.1);
+}
+
+#registro {
+    background-color: #f7f7f7;
+    padding: 40px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 40px 0;
+}
+
+#registro form div {
+    margin-bottom: 10px;
+}
+
+#registro label {
+    display: block;
+    margin-bottom: 1px;
+}
+/*Para el ancho y largo de formualario*/
+#registro input,
+#registro select,
+#registro textarea {
+    width: 100%;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: border-color 0.3s;
+}
+
+#registro input:focus,
+#registro select:focus,
+#registro textarea:focus {
+    border-color: #00509E;
+    outline: none;
+}
+/*Para el boton de enviar formulario*/ 
+#registro button {
+    background-color: #002B5B;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#registro button:hover {
+    background-color: #001F4D;
+}
+
+#contacto {
+    background-color: #002B5B;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#contacto p {
+    margin: 10px 0;
+}
+
+.footer {
+    background-color: #eb1414;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    margin: 0 10px;
+}
+
+.social-icons img {
+    width: 30px;
+    height: auto;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+

@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@1,300&display=swap');
+
+body {
+    font-family: 'Work Sans', sans-serif;
+}
+
+header {
+    width: 80%;
+    height: 95vh;
+    margin: auto;
+}
+
+header nav {
+    width: 95%;
+    height: 7%;
+
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header nav h4 {
+    color: #f7f7f7;
+}
+
+header nav img {
+    width: 100px;
+    height: 50px;
+    margin-left: -350px;
+
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+
+}
+
+header nav ul li {
+    padding: 3px 15px;
+}
+
+header nav ul li:nth-child(1) {
+    background: #0618e0;
+    border-radius: 20px;
+    padding: 5px 20px;
+
+}
+
+header nav ul li:nth-child(1) a {
+    color: #fff;
+
+}
+
+header nav ul li:nth-child(2) {
+    background: #0318fa;
+    border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(2) a {
+    color: #fff;
+
+}
+
+header nav ul li:nth-child(3) {
+    background: #f7f7f7;
+    border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(4) {
+    background: #f7f7f7;
+    border-radius: 20px;
+
+}
+
+
+
+header nav ul li:nth-child(5) {
+    background: #ff0000;
+    border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(5) a {
+    color: #fff;
+    border-radius: 20px;
+}
+
+
+header nav ul li a {
+    text-decoration: none;
+    color: #1b1bd6;
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s linear;
+}
+
+header nav ul li a:hover {
+    color: rgb(41, 219, 219);
+}
+
+header nav .bi-three-dots {
+    display: none;
+}
+
+header .content {
+    position: relative;
+    width: 100%;
+    height: 93%;
+}
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    background: url(img/fondo33.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+body .contenedor h1 {
+    text-align: center;
+    color: #f7f7f7;
+}
+
+#form {
+    background-color: black;
+    height: 550px;
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+    opacity: 0.7;
+
+}
+
+#form h3 {
+    border-bottom: 2px solid #0318fa;
+    color: #f7f7f7;
+    width: 210px;
+    padding: 5px;
+
+
+}
+::placeholder{
+    color: #f7f7f7;
+
+}
+#input #input-group {
+    width: 300px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+
+}
+#input2 #input-group {
+    width: 195px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+}
+#input3 {
+    color: #f7f7f7;
+}
+#input3 span {
+    color: #aa8bff;
+}
+#input3 #input-group{
+    margin-left:50px ;
+    
+}
+#input4 #input-group {
+    width: 300px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+
+}
+#input4 #input-group1 {
+    width: 615px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+    
+}
+#input4 h3{
+    border-bottom: 2px solid #0318fa;
+    color: #f7f7f7;
+    width: 220px;
+    padding: 5px;
+
+}
+#input6 #input-group {
+    width: 300px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+     
+}
+#input6 #input-group1 {
+    width: 615px;
+    margin: 5px;
+    border-top: none;
+    border-left: none;
+    margin-right: none;
+    outline: none;
+    background: transparent;
+    color: #f7f7f7;
+
+}
+button {
+    position: relative;
+    left: 300px;
+    margin-top: 50px;
+    padding: 10px 30px;
+    border: 2px solid #ee0000;
+    border-radius: 20px;
+    background: #000;
+    color: #ffffff;
+    outline: none;
+    cursor: pointer;
+    transition: .3s linear;
+}
+button:hover{
+    background: rgb(94, 94, 94);
+  border: 2px solid rgb(94, 94, 94);
+}

@@ -1,0 +1,28 @@
+# Base de datos interna: tiene usuarios y contraseñas reales de quien usa el sitio
+dsw_data/*
+!dsw_data/.gitkeep
+!dsw_data/.htaccess
+!dsw_data/index.html
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos viejos que ya no se usan (esquema MySQL anterior)
+/base_de_datos.sql
+/opcional_tarjetas.sql
+
+# Carpeta de pruebas (no está enlazada en el portal)
+/prueba/
+
+# Basura del sistema y del editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+*.bak
+
+# Si algún día guardas tus datos reales aparte, descomenta:
+# dsw_config.local.php

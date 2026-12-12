@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DataNerdsCentral</title>
+    <link rel="shortcut icon" href="./images/hola.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="normalize.css" />
+    <link rel="stylesheet" href="estilos.css" />
+
+    <meta name="theme-color" content="#2091F9" />
+
+    <meta name="title" content="Aprende Informática desde cero" />
+    <meta
+      name="description"
+      content="Hola, soy una descripción que verás cuando busques algo de mi temática en Google."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alexcgdesign.github.io" />
+    <meta property="og:title" content="Aprende Informática desde cero" />
+    <meta
+      property="og:description"
+      content="Hola, soy una descripción que verás cuando busques algo de mi temática en Google."
+    />
+    <meta
+      property="og:image"
+      content="https://alexcgdesign.github.io/images/css.jpg"
+    />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.jordanalex.com/" />
+    <meta property="twitter:title" content="Aprende CSS desde cero" />
+    <meta
+      property="twitter:description"
+      content="Hola, soy una descripción que verás cuando busques algo de mi temática en Google."
+    />
+    <meta
+      property="twitter:image"
+      content="https://alexcgdesign.github.io/images/css.jpg"
+    />
+  <script>/*dsw-escala*/(function () { var BASE = 1920, MIN = 0.3, d = document.documentElement, tocados = [], t0; function W() { var i = window.innerWidth || d.clientWidth, s = window.screen && window.screen.width; return (s && 'ontouchstart' in window && i > s) ? s : i; } function ancho() { var b = document.body; return Math.max(d.scrollWidth, b ? b.scrollWidth : 0); } function recortado(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p), o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().width <= w + 1) return true; } return false; } function carrusel(e, cs) { if (cs.transform && cs.transform !== 'none') return true; if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && e.children.length >= 3) return true; if (cs.whiteSpace === 'nowrap' && e.children.length >= 3) return true; return false; } function fueraDeFlujo(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p); if (s.position === 'absolute' || s.position === 'fixed') return true; var o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().right <= w + 2) return true; } return false; } function anchoReal(w) { var els = document.body.getElementsByTagName('*'), m = 0, i, e, r, cs; for (i = 0; i < els.length; i++) { e = els[i]; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed' || cs.position === 'absolute') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0 || r.right > w * 6 || r.right <= m) continue; if (fueraDeFlujo(e, w)) continue; m = r.right; } return m; } function deshacer() { for (var i = tocados.length - 1; i >= 0; i--) { tocados[i][0].style.cssText = tocados[i][1]; } tocados = []; d.style.zoom = ''; } function tocar(e, css) { tocados.push([e, e.style.cssText]); e.style.cssText += ';' + css; } function grande(w) { d.style.zoom = String(+(w / BASE).toFixed(4)); var els = document.body.getElementsByTagName('*'); for (var i = 0; i < els.length; i++) { if (Math.abs(parseFloat(getComputedStyle(els[i]).width) - w) < 3) tocar(els[i], 'max-width:100%'); } } function pequena(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r, lista = []; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK' || t === 'META') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') continue; if (t === 'IMG' || t === 'VIDEO' || t === 'IFRAME' || t === 'CANVAS' || t === 'svg') { if (e.getBoundingClientRect().width > w) tocar(e, 'max-width:100%' + ((t === 'IMG' || t === 'VIDEO') ? ';height:auto' : '')); continue; } if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.scrollWidth > e.clientWidth + 2 && (((t === 'UL' || t === 'OL' || t === 'NAV' || t === 'HEADER')) || (cs.overflowX === 'visible' && !recortado(e, w)))) { tocar(e, 'flex-wrap:wrap'); for (var k = 0; k < e.children.length; k++) tocar(e.children[k], 'min-width:0'); } if (cs.position === 'fixed' && (t === 'NAV' || t === 'HEADER') && e.scrollHeight > e.clientHeight + 4 && parseFloat(cs.top) <= 0) { tocar(e, 'position:sticky;top:0;height:auto;min-height:0'); } if ((cs.display === 'flex') && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && w <= 820 && t !== 'UL' && t !== 'NAV') { var hijos = [], sum = 0, cw = e.getBoundingClientRect().width, grandes = 0, q; for (var h = 0; h < e.children.length; h++) { q = e.children[h]; if (q.tagName === 'SCRIPT' || q.tagName === 'STYLE') continue; var qr = q.getBoundingClientRect(); if (qr.width <= 0) continue; hijos.push(qr.width); sum += qr.width; if ((q.textContent || '').trim().length >= 40 || q.querySelector('img,video,canvas,iframe')) grandes++; } if (hijos.length >= 2 && hijos.length <= 4 && cw <= w + 5 && sum >= cw * 0.8 && grandes === hijos.length && Math.max.apply(null, hijos) <= cw * 0.7) { tocar(e, 'flex-direction:column;align-items:stretch'); for (h = 0; h < e.children.length; h++) tocar(e.children[h], 'width:100%;max-width:100%;box-sizing:border-box;flex:none;margin-left:0;margin-right:0'); } } if (t === 'ASIDE' && (cs.position === 'sticky' || cs.position === 'fixed') && w <= 820 && e.getBoundingClientRect().width < w * 0.6) { tocar(e, 'position:static;height:auto;width:100%;max-width:100%'); } if (cs.display === 'grid' && cs.gridTemplateAreas !== 'none' && w <= 600 && cs.gridTemplateColumns.split(' ').length === 2) { tocar(e, 'grid-template-columns:100%;grid-template-areas:none'); for (var g = 0; g < e.children.length; g++) tocar(e.children[g], 'grid-area:auto'); } else if (cs.display === 'grid' && cs.gridTemplateAreas === 'none') { var cols = cs.gridTemplateColumns.split(' ').length; if (cols >= 3 && w <= 820) tocar(e, 'grid-template-columns:repeat(auto-fit,minmax(min(100%,' + (w <= 480 ? 150 : 220) + 'px),1fr))'); else if (cols === 2 && w <= 480) tocar(e, 'grid-template-columns:100%'); } } els = document.body.getElementsByTagName('*'); for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; r = e.getBoundingClientRect(); if (r.right > w + 1 && r.width > 0) lista.push(e); } for (i = 0; i < lista.length; i++) { e = lista[i]; t = e.tagName; cs = getComputedStyle(e); if (cs.position === 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue; if (recortado(e, w) && carrusel(e, cs)) continue; if (cs.display === 'flex' && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.children.length >= 2 && t !== 'UL') tocar(e, 'flex-wrap:wrap'); if (t === 'TABLE') tocar(e, 'display:block;overflow-x:auto;max-width:100%'); else tocar(e, 'max-width:100%;box-sizing:border-box'); } textos(w); if (ancho() > w + 6) { forzar(w); forzar(w); } var a = ancho(); if (a > w + 6) { var real = anchoReal(w); if (real <= w + 6) { tocar(d, 'overflow-x:hidden'); tocar(document.body, 'overflow-x:hidden'); } else d.style.zoom = String(+Math.max(MIN, w / real).toFixed(4)); } } function textos(w) { var els = document.body.getElementsByTagName('*'), i, j, e, t, cs, r, n, tiene, fs, disp, avail, need, ratio; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'svg' || t === 'IMG' || t === 'SELECT' || t === 'TEXTAREA' || t === 'INPUT') continue; tiene = false; for (j = 0; j < e.childNodes.length; j++) { n = e.childNodes[j]; if (n.nodeType === 3 && n.nodeValue.replace(/\s+/g, '').length > 1) { tiene = true; break; } } if (!tiene) continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; disp = cs.display; var sobra = (disp === 'inline' || disp === 'contents') ? (r.right > w + 1) : (e.scrollWidth > e.clientWidth + 2 || r.right > w + 1); if (!sobra || recortado(e, w + 99999)) continue; avail = (disp === 'inline') ? (w - Math.max(r.left, 0) - 8) : Math.min(e.clientWidth || r.width, w - Math.max(r.left, 0) - 4); need = (disp === 'inline') ? r.width : Math.max(e.scrollWidth, r.width); if (avail < 40 || need <= avail) continue; ratio = avail / need; fs = parseFloat(cs.fontSize); if (ratio >= 0.55 && fs * ratio * 0.97 >= 11) tocar(e, 'font-size:' + (fs * ratio * 0.97).toFixed(1) + 'px;overflow-wrap:anywhere'); else tocar(e, 'overflow-wrap:anywhere;word-break:break-word'); } } function forzar(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.right <= w + 2) continue; var css = 'max-width:100%;box-sizing:border-box;min-width:0'; if (t === 'IMG' || t === 'VIDEO') css += ';height:auto'; if (t === 'PRE') css += ';white-space:pre-wrap'; if (cs.display === 'flex' || cs.display === 'inline-flex') css += ';flex-wrap:wrap'; tocar(e, css); } } function ajustar() { try { if (!document.body) return; deshacer(); var w = W(); if (w > BASE) grande(w); else if (w <= 1100) pequena(w); } catch (x) {} } function pronto() { clearTimeout(t0); t0 = setTimeout(ajustar, 120); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustar); else ajustar(); window.addEventListener('load', function () { ajustar(); setTimeout(ajustar, 700); }); window.addEventListener('resize', pronto); window.addEventListener('orientationchange', pronto); })();</script></head>
+
+  <body>
+    <header class="hero">
+      <nav class="nav container">
+        <div class="nav__logo">
+          <h2 class="nav__title">Curso de Informática.</h2>
+        </div>
+
+        <ul class="nav__link nav__link--menu">
+          <li class="nav__items">
+            <a href="#" class="nav__links">Inicio</a>
+          </li>
+          <li class="nav__items">
+            <a href="acercade.html" class="nav__links">Acerca de</a>
+          </li>
+          <li class="nav__items">
+            <a href="#" class="nav__links">Contacto</a>
+          </li>
+          <li class="nav__items">
+            <a href="#" class="nav__links">Blog</a>
+          </li>
+
+          <img src="./images/close.svg" class="nav__close" />
+        </ul>
+
+        <div class="nav__menu">
+          <img src="./images/menu.svg" class="nav__img" />
+        </div>
+      </nav>
+
+      <section class="hero__container container">
+        <h1 class="hero__title">Aprende Informática hasta dominarla.</h1>
+        <p class="hero__paragraph">
+          Elige aprender Informática de una ves por todas, aquí encontraras
+          distintos links para videos que te enseñaran los distintos niveles de
+          informática.
+        </p>
+        <li><a href="pag2.html" class="cta">Comienza ahora</a></li>
+      </section>
+    </header>
+
+    <main>
+      <section class="container about">
+        <h2 class="subtitle">¿Qué aprenderás en este curso?</h2>
+        <p class="about__paragraph">
+          Todo lo necesario y basico de la informática, conjunto con distintos
+          links que te enviaran a videos sobre los distitos niveles de
+          informática.
+        </p>
+
+        <div class="about__main">
+          <article class="about__icons">
+            <img src="./images/shapes.svg" class="about__icon" />
+            <h3 class="about__title">Nivel Usuario</h3>
+            <p class="about__paragrah">
+              Se defiende en funciones básicas, habituales y normales, siempre
+              que no surjan problemas.
+            </p>
+          </article>
+
+          <article class="about__icons">
+            <img src="./images/paint.svg" class="about__icon" />
+            <h3 class="about__title">Nivel Usuario Avanzado</h3>
+            <p class="about__paragrah">
+              Manejo con agilidad y soltura, sabe solucionar pequeños problemas
+              o errores de funcionamiento, utiliza algunos atajos de teclado.
+            </p>
+          </article>
+
+          <article class="about__icons">
+            <img src="./images/code.svg" class="about__icon" />
+            <h3 class="about__title">Nivel Profesional</h3>
+            <p class="about__paragrah">manejo con determinación y seguridad.</p>
+          </article>
+
+          <article class="about__icons">
+            <img src="./images/code.svg" class="about__icon" />
+            <h3 class="about__title">Nivel Experto</h3>
+            <p class="about__paragrah">
+              Es aquel que ya domina todo lo necesesario de la informática
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="knowledge">
+        <div class="knowledge__container container">
+          <div class="knowledege__texts">
+            <h2 class="subtitle">
+              Curso completo de informática. ¡Domina la informática de una vez
+              por todas!
+            </h2>
+            <p class="knowledge__paragraph">
+              No te quedes de brazos cruzados, que esperas aprende informática
+              de una vez por todas.
+            </p>
+            <a href="#" class="cta">Entra al curso</a>
+          </div>
+
+          <figure class="knowledge__picture">
+            <img src="./images/3.avif" class="knowledge__img" />
+          </figure>
+        </div>
+      </section>
+
+      <section class="price container">
+        <h2 class="subtitle">Obten el curso que mas te convenga</h2>
+
+        <div class="price__table">
+          <div class="price__element">
+            <p class="price__name">Nivel Usuario</p>
+            <h3 class="price__price">Free</h3>
+
+            <div class="price__items">
+              <p class="price__features">Word</p>
+              <p class="price__features">Exel</p>
+              <p class="price__features">PowerPoint</p>
+            </div>
+
+            <li><a href="pag2.html" class="price__cta">Empieza ahora</a></li>
+          </div>
+
+          <div class="price__element price__element--best">
+            <p class="price__name">Nivel Usuario Avanzado</p>
+            <h3 class="price__price">Free</h3>
+
+            <div class="price__items">
+              <p class="price__features">Atajos de teclado</p>
+              <p class="price__features">Formulas y funciones (de Exel)</p>
+              <p class="price__features">
+                Filtros automaticos y flitros avanzados
+              </p>
+            </div>
+
+            <li><a href="pag3.html" class="price__cta">Empieza ahora</a></li>
+          </div>
+
+          <div class="price__element">
+            <p class="price__name">Nivel Profesional</p>
+            <h3 class="price__price">Free</h3>
+
+            <div class="price__items">
+              <p class="price__features">Componentes de una computadora</p>
+              <p class="price__features">Software</p>
+              <p class="price__features">Hardware</p>
+            </div>
+
+            <li><a href="pag4.html" class="price__cta">Empieza ahora</a></li>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimony">
+        <div class="testimony__container container">
+          <img
+            src="./images/leftarrow.svg"
+            class="testimony__arrow"
+            id="before"
+          />
+
+          <section class="testimony__body testimony__body--show" data-id="1">
+            <div class="testimony__texts">
+              <h2 class="subtitle">
+                Mi nombre es María Alexandra,
+                <span class="testimony__course">estudiante de informátia.</span>
+              </h2>
+              <p class="testimony__review">
+                He estado viendo algunos videos de los que ponen en esta pagina
+                y son muy buenos ya que algunos enseñan agunas cosa importantes
+                que no enseñan en escuelas y eso me gusta mucho
+              </p>
+            </div>
+
+            <figure class="testimony__picture">
+              <img src="./images/face.jpg" class="testimony__img" />
+            </figure>
+          </section>
+
+          <section class="testimony__body" data-id="2">
+            <div class="testimony__texts">
+              <h2 class="subtitle">
+                Mi nombre es Alejandra Perez,
+                <span class="testimony__course">estudiante de CSS.</span>
+              </h2>
+              <p class="testimony__review">
+                Ya llevo un tiempo mirando las clases de los canales de Youtube
+                que ponen y en parte algunos me sirven y otros son un poco, como
+                decirlo, fuera de mi linea, ya que no les logro entender, pero
+                espero que con el tiempo les logre entender.
+              </p>
+            </div>
+
+            <figure class="testimony__picture">
+              <img src="./images/face2.jpg" class="testimony__img" />
+            </figure>
+          </section>
+
+          <section class="testimony__body" data-id="3">
+            <div class="testimony__texts">
+              <h2 class="subtitle">
+                Mi nombre es Kevin Arteaga.
+                <span class="testimony__course"
+                  >estudiante de informática.</span
+                >
+              </h2>
+              <p class="testimony__review">
+                Llevo algo de tiempo estudiando y me va muy bien.
+              </p>
+            </div>
+
+            <figure class="testimony__picture">
+              <img src="./images/face3.jpg" class="testimony__img" />
+            </figure>
+          </section>
+
+          <section class="testimony__body" data-id="4">
+            <div class="testimony__texts">
+              <h2 class="subtitle">
+                Mi nombre es Kevin Ramirez,
+                <span class="testimony__course">estudiante de CSS.</span>
+              </h2>
+              <p class="testimony__review">
+                Gracias a todos los videos que e encontrado en esta pagina e
+                logrado mejorar en la informática.
+              </p>
+            </div>
+
+            <figure class="testimony__picture">
+              <img src="./images/face4.jpg" class="testimony__img" />
+            </figure>
+          </section>
+
+          <img
+            src="./images/rightarrow.svg"
+            class="testimony__arrow"
+            id="next"
+          />
+        </div>
+      </section>
+
+      <section class="questions container">
+        <h2 class="subtitle">Preguntas frecuentes</h2>
+        <p class="questions__paragraph">
+          En la parte de abajo encontraras las preguntas mas frecuentes que nos
+          suelen hacer.
+        </p>
+
+        <section class="questions__container">
+          <article class="questions__padding">
+            <div class="questions__answer">
+              <h3 class="questions__title">
+                ¿Qué es la informática?
+                <span class="questions__arrow">
+                  <img src="./images/arrow.svg" class="questions__img" />
+                </span>
+              </h3>
+
+              <p class="questions__show">
+                La informática, también llamada computación, es el área de la
+                ciencia que se encarga de estudiar la administración de métodos,
+                técnicas y procesos con el fin de almacenar, procesar y
+                transmitir información y datos en formato digital. La
+                informática abarca desde disciplinas teóricas (como algoritmos,
+                teoría de la computación y teoría de la información) hasta
+                disciplinas prácticas (incluido el diseño y la implementación de
+                hardware y software). La informática generalmente se considera
+                un área de investigación académica y distinta de la programación
+                informática.
+              </p>
+            </div>
+          </article>
+
+          <article class="questions__padding">
+            <div class="questions__answer">
+              <h3 class="questions__title">
+                ¿Qué aprenderé en este curso?
+                <span class="questions__arrow">
+                  <img src="./images/arrow.svg" class="questions__img" />
+                </span>
+              </h3>
+
+              <p class="questions__show">
+                En este curso aprenderas cada uno de los niveles de la
+                informática ya sea de nivel usuario hasta nivel experto.
+              </p>
+            </div>
+          </article>
+
+          <article class="questions__padding">
+            <div class="questions__answer">
+              <h3 class="questions__title">
+                ¿Qué es informática nivel experto?
+                <span class="questions__arrow">
+                  <img src="./images/arrow.svg" class="questions__img" />
+                </span>
+              </h3>
+
+              <p class="questions__show">
+                Es aquella que dominan las personas que se saben todos los
+                atajos del teclado, saben programación y todo lo relacionado a
+                Word, Exel y PowerPoint.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="questions__offer">
+          <h2 class="subtitle">¿Estas listo para aprender informática?</h2>
+          <p class="questions__copy">
+            Que esperas para aprender informática te tenemos los mejores videos
+            para que logres mejorar tu nivel.
+          </p>
+          <a href="#" class="cta">Aprende ahora</a>
+        </section>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <section class="footer__container container">
+        <nav class="nav nav--footer">
+          <h2 class="footer__title">Curso de informática.</h2>
+
+          <ul class="nav__link nav__link--footer">
+            <li class="nav__items">
+              <a href="#" class="nav__links">Inicio</a>
+            </li>
+            <li class="nav__items">
+              <a href="#" class="nav__links">Acerca de</a>
+            </li>
+            <li class="nav__items">
+              <a href="#" class="nav__links">Contacto</a>
+            </li>
+            <li class="nav__items">
+              <a href="#" class="nav__links">Blog</a>
+            </li>
+          </ul>
+        </nav>
+
+        <form
+          class="footer__form"
+          action="https://formspree.io/f/mknkkrkj"
+          method="POST"
+        >
+          <h2 class="footer__newsletter">Suscribete a la newsletter</h2>
+          <div class="footer__inputs">
+            <input
+              type="email"
+              placeholder="Email:"
+              class="footer__input"
+              name="_replyto"
+            />
+            <input type="submit" value="Registrate" class="footer__submit" />
+          </div>
+        </form>
+      </section>
+
+      <section class="footer__copy container">
+        <h3 class="footer__copyright">
+          Derechos reservados &copy; DataNerdsCentral
+        </h3>
+      </section>
+    </footer>
+
+    <script src="slider.js"></script>
+    <script src="questions.js"></script>
+    <script src="menu.js"></script>
+  </body>
+</html>

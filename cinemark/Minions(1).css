@@ -1,0 +1,266 @@
+body {
+    margin: 0px;
+    padding: 0px;
+    font-family: poppins;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    border: 1px solid rgba(54, 2, 2, 0.04);
+    background-color: #570505;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 100;
+}
+.logo img{
+    height: 70px;
+    width: 100%;
+}
+nav .menu{
+    display: flex;
+}
+nav .menu li a{
+    background-color: #570505;
+    height: 40px;
+    line-height: 43px;
+    margin: 0px;
+    padding: 0px 22px;
+    display: flex;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #fafafa;
+    letter-spacing: 1px;
+}
+nav .menu li a:hover{
+    background-color: #831f1f;
+    color:#fffcfc;
+    box-shadow: 5px 10px 30px rgba(66, 7, 7, 0.1);
+    transition: all ease 0.2s;
+}
+.btns{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.btns a{
+    width: 130px;
+    height: 40px;
+    border: none;
+    color: hsl(0, 100%, 100%);
+    background-color: #570505;
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+}
+.btns a:hover{
+    background-color: #831f1f;
+}
+#main{
+    padding-top: 80px;
+    background-color: #e4e0e0;
+}
+.content {
+    padding: 80px;
+}
+.content img {
+    max-width: 200%;
+    border-radius: 4px;
+    float: left;
+    margin-right: 10px;
+}
+.details {
+    margin-top: 20px;
+}
+.details p {
+    margin: 5px 0;
+    overflow: hidden;
+}
+.dates {
+    flex-wrap: wrap;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+.dates div {
+    position: relative;
+    background-color: #42424210;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex: 1 1 100px;
+    overflow: hidden;
+    margin: 4px;
+    padding: 4px;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color;
+}
+.dates div:hover{
+    background-color: #8d2727;
+}
+a{
+    color: #242424;
+    text-decoration: none;
+}
+a:hover{
+    color: #e4e0e0;
+}
+.description {
+    margin-top: 5px;
+    text-align: justify;
+}
+footer {
+    background-color: #570505;
+    color: #fff;
+    padding: 5px;
+    flex: 1;
+  }
+  
+  .contact-content {
+    padding: 10px;
+    margin-bottom: 10px; /* Espacio entre la sección de contacto y el texto de derechos de autor */
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Alinea el contenido a la izquierda */
+    margin-left: 20px; /* Agrega un poco de margen a la izquierda */
+  }
+  
+  .contact-content h2 {
+    font-size: 1.5em;
+  }
+  
+  .contact-content p {
+    margin: 5px 0;
+  }
+  
+  .social-links {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+  }
+  
+  .social-links li {
+    margin-right: 10px;
+  }
+  
+  .social-links a {
+    text-decoration: none;
+  }
+  
+  .social-links img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+  }
+  
+  footer p {
+    margin-top: auto; /* Asegura que el texto "Todos los derechos reservados" esté siempre al final */
+    text-align: center; /* Alinea el texto al lado izquierdo */
+    margin-left: 20px; /* Agrega un poco de margen a la izquierda */
+  }
+nav .menu-btn{
+    display: none;
+}
+@media(max-width: 1100px){
+    nav{
+        justify-content: space-between;
+        height: 70px;
+        padding: 0px 10px;
+    }
+    nav .menu{
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0px;
+        background: #fff;
+        border-bottom: 4px solid #242424;
+        width: 100%;
+        padding: 0px;
+        margin: 0px;
+    }
+    .menu li{
+        width: 100%;
+    }
+    nav .menu li a{
+        width: 100%;
+        height: 40px;
+        align-items: center;
+        margin: 0px;
+        padding: 25px;
+        border: 1px solid rgba(38, 38, 38, 0.03);
+    }
+    nav .menu-icon{
+        cursor: pointer;
+        float: right;
+        padding: 28px 20px;
+        position: relative;
+        user-select: none;
+        display: block;
+    }
+    nav .menu-icon .nav-icon{
+        background-color: #f7f3f3;
+        display: block;
+        height: 2px;
+        position: relative;
+        transition: background 0.2s ease-out;
+        width: 18px;
+    }
+    nav .menu-icon .nav-icon:before,
+    nav .menu-icon .nav-icon:after{
+        background: #fffefe;
+        content: '';
+        display: block;
+        height: 100%;
+        position: absolute;
+        transition: all ease-out 0.2s;
+        width: 100%;
+    }
+    nav .menu-icon .nav-icon:before{
+        top: 5px;
+    }
+    nav .menu-icon .nav-icon:after{
+        top: -5px;
+    }
+    nav .menu-btn:checked ~ .menu-icon .nav-icon{
+        background: transparent;
+    }
+    nav .menu-btn:checked ~ .menu-icon .nav-icon:before{
+        transform: rotate(-45deg);
+        top: 0;
+    }
+    nav .menu-btn:checked ~ .menu-icon .nav-icon:after{
+        transform: rotate(45deg);
+        top: 0;
+    }
+    nav .menu-btn:checked ~ .menu{
+        display: block;
+    }
+}
+@media(max-width:680px){
+    footer{
+        justify-content: space-between;
+        padding: 0px 20px;
+        text-align: center;
+    }
+}
+@media(max-width:440px){
+    .logo img{
+        height: 30px;
+    }
+    
+}

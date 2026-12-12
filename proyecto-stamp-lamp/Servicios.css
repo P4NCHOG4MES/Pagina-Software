@@ -1,0 +1,78 @@
+body {
+    background-image: url(img2/bg3.jpg);
+    background-size: cover;
+}
+
+
+.menu-1 {
+    text-align: center;
+    color: black;
+}
+
+
+.menu-2 {
+    text-align: center;
+    color: rgb(44, 40, 40);
+}
+
+.menu-7{
+    text-align: center;
+    color: black;
+}
+
+.menu-3 {
+    text-align: center;
+    color: rgb(44, 36, 36);
+}
+
+.menu-8 {
+    text-align: center;
+    color: black;
+}
+
+.menu-4 {
+    text-align: center;
+    color: rgb(44, 36, 36);
+}
+
+.menu-9 {
+    text-align: center;
+    color: black;
+}
+
+.menu-5 {
+    text-align: center;
+    color: rgb(44, 36, 36);
+}
+
+.menu-10 {
+    text-align: center;
+    color: black;
+}
+
+.menu-6 {
+    text-align: center;
+    color: rgb(44, 36, 36);
+}
+
+.menu-11 {
+    text-align: center;
+    color: black;
+}
+
+.btn {
+    border-radius: 20px;
+    margin-top: 35px;
+    background-color: #05053b;
+    padding: 10px 20px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: rgb(67, 0, 130);
+}
+
+.button {
+    text-align: center;
+}

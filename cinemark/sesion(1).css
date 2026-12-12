@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url('imagenes/fond.jpg'); /* Ruta a tu imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Fondo fijo al hacer scroll */
+}
+
+.login-container {
+    background-color: rgba(255, 255, 255, 0.9); /* Fondo blanco semitransparente */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5); /* Sombra para resaltar */
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    text-align: center;
+    color: #333; /* Texto oscuro para buen contraste */
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333; /* Texto oscuro */
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc; /* Bordes claros */
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.8); /* Fondo de inputs semitransparente */
+}
+
+#cinema-select {
+    display: block;
+    width: 90%;
+    padding: 7px;
+    font-size: 16px;
+    border:6px solid #f3f2f2;
+    border-radius: 5px;
+    margin-bottom: 15px;
+  }
+  
+  #accept-btn {
+    display: block;
+    width: 90%;
+    background-color: #830f0f;
+    color: #fcf7f7;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }

@@ -1,0 +1,291 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Raleway', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+}
+ 
+  body{
+    background: var(--bg-color);
+    color: var(--text-color);
+    background-color: #fdc3e7;
+}
+  header{
+    position: relative;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+}
+  .logo{
+    font-size: 30px;
+}
+  .navbar{
+    display: flex;
+}
+  .navbar a{
+  color: var(--text-color);
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  margin: 2px 25px;
+  border-bottom: 2px solid transparent;
+  transition: all .40s ease;
+  color: #0e0d0d;
+ 
+}
+
+.container{
+    margin: auto;
+}
+.section_2{
+    width: 75%;
+    margin: auto;
+    padding: 100px 0;
+
+}
+.section_2-title{
+    font-family: 'roboto' sans-serif;
+    font-size: 40px;
+    color: #f86262;
+    font-weight: bold;
+    margin: 25px 0;
+    position: relative;
+    text-align: center;
+    top: 20px;
+
+}
+.us{
+    display: flex;
+
+}
+.us-texto{
+    width: 60%;
+    padding: 0 10% 0 0;
+    position: relative;
+    bottom: 1px;
+    
+
+}
+.us-paragraph{
+    font-family: 'roboto';
+    font-size: 18px;
+    text-align: justify;
+
+}
+.paragraph-text{
+    margin: 10px 0;
+
+}
+.us-img{
+    width: 40%;
+    position: relative;
+    bottom: -1rem;
+}
+.img-img{
+    object-fit: cover;
+    width: 100%;
+    border-radius: 5px;
+}
+
+.section_4{
+    width: 75%;
+    margin: auto;
+    padding: 100px 0;
+
+}
+.section_4-title{
+    font-family: 'roboto' sans-serif;
+    font-size: 40px;
+    color: #f86262;
+    font-weight: bold;
+    margin: 25px 0;
+    position: relative;
+    text-align: center;
+    bottom: 7rem;
+
+}
+.us-2{
+    display: flex;
+
+}
+.us-texto-2{
+    width: 60%;
+    padding: 0 10% 0 0;
+    position: relative;
+    bottom: 8rem;
+    
+
+}
+.us-paragraph-2{
+    font-family: 'roboto';
+    font-size: 18px;
+    text-align: justify;
+
+}
+.paragraph-text-2{
+    margin: 40px 0;
+
+}
+.us-img-2{
+    width: 40%;
+    
+}
+.img-img-2{
+    object-fit: cover;
+    width: 100%;
+    border-radius: 5px;
+    position: relative;
+    bottom: 7rem;
+}
+
+.section_3{
+    width: 75%;
+    margin: auto;
+    padding: 100px 0;
+
+}
+.section_3-title{
+    font-family: 'roboto' sans-serif;
+    font-size: 40px;
+    color: #f86262;
+    font-weight: bold;
+    margin: 25px 0;
+    position: relative;
+    text-align: center;
+    bottom: 16rem;
+
+}
+.us-1{
+    display: flex;
+
+}
+.us-texto-1{
+    width: 60%;
+    padding: 0 10% 0 0;
+    position: relative;
+    bottom: 18rem;
+    
+
+}
+.us-paragraph-1{
+    font-family: 'roboto';
+    font-size: 18px;
+    text-align: justify;
+
+}
+.paragraph-text-1{
+    margin: 40px 0;
+
+}
+.us-img-1{
+    width: 40%;
+    
+}
+.img-img-1{
+    object-fit: cover;
+    width: 100%;
+    border-radius: 5px;
+    position: relative;
+    bottom: 16rem;
+}
+
+.section_5{
+    width: 75%;
+    margin: auto;
+    padding: 100px 0;
+
+}
+.section_5-title{
+    font-family: 'roboto' sans-serif;
+    font-size: 40px;
+    color: #f86262;
+    font-weight: bold;
+    margin: 25px 0;
+    position: relative;
+    text-align: center;
+    bottom: 24rem;
+
+}
+.us-3{
+    display: flex;
+
+}
+.us-texto-3{
+    position: relative;
+    bottom: 25rem;
+    
+
+}
+.us-paragraph-3{
+    font-size: 20px;
+    text-align: justify;
+    
+
+}
+.paragraph-text-3{
+    margin: 40px 0;
+}
+
+.pie-pagina{
+    margin-top: 2rem;
+    background-color: rgb(20,20,20);
+    padding: 1rem;
+}
+@media(min-width:768px){
+    .contenedor-piepagina{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+}
+.info{
+    flex: 0 0 calc(20% - 0.5rem);
+    margin-bottom: 0.5rem;
+}
+.info h3, .info p{
+    color: white;
+    text-align: center;
+}
+.info h3{
+    font-size: 1rem;
+}
+.info p{
+    font-size: 1rem;
+}
+
+
+.redes-pie{
+    text-align: center;
+}
+.info input[type="email"]{
+    font-family: var(--parrafos);
+    display: inline-block;
+    margin-bottom: 2rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+}
+
+
+.info input[type="submit"]{
+    padding: .1rem 2rem;
+    font-size: 1rem;
+    border-radius: 0;
+}
+.footer{
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    padding: 1rem;
+    font-size: 1rem;
+}

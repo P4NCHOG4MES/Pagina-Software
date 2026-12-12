@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos postrespag.css">
+    <title>Pastelería Carlita Joya</title>
+<script>/*dsw-escala*/(function () { var BASE = 1920, MIN = 0.3, d = document.documentElement, tocados = [], t0; function W() { var i = window.innerWidth || d.clientWidth, s = window.screen && window.screen.width; return (s && 'ontouchstart' in window && i > s) ? s : i; } function ancho() { var b = document.body; return Math.max(d.scrollWidth, b ? b.scrollWidth : 0); } function recortado(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p), o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().width <= w + 1) return true; } return false; } function carrusel(e, cs) { if (cs.transform && cs.transform !== 'none') return true; if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && e.children.length >= 3) return true; if (cs.whiteSpace === 'nowrap' && e.children.length >= 3) return true; return false; } function fueraDeFlujo(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p); if (s.position === 'absolute' || s.position === 'fixed') return true; var o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().right <= w + 2) return true; } return false; } function anchoReal(w) { var els = document.body.getElementsByTagName('*'), m = 0, i, e, r, cs; for (i = 0; i < els.length; i++) { e = els[i]; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed' || cs.position === 'absolute') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0 || r.right > w * 6 || r.right <= m) continue; if (fueraDeFlujo(e, w)) continue; m = r.right; } return m; } function deshacer() { for (var i = tocados.length - 1; i >= 0; i--) { tocados[i][0].style.cssText = tocados[i][1]; } tocados = []; d.style.zoom = ''; } function tocar(e, css) { tocados.push([e, e.style.cssText]); e.style.cssText += ';' + css; } function grande(w) { d.style.zoom = String(+(w / BASE).toFixed(4)); var els = document.body.getElementsByTagName('*'); for (var i = 0; i < els.length; i++) { if (Math.abs(parseFloat(getComputedStyle(els[i]).width) - w) < 3) tocar(els[i], 'max-width:100%'); } } function pequena(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r, lista = []; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK' || t === 'META') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') continue; if (t === 'IMG' || t === 'VIDEO' || t === 'IFRAME' || t === 'CANVAS' || t === 'svg') { if (e.getBoundingClientRect().width > w) tocar(e, 'max-width:100%' + ((t === 'IMG' || t === 'VIDEO') ? ';height:auto' : '')); continue; } if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.scrollWidth > e.clientWidth + 2 && (((t === 'UL' || t === 'OL' || t === 'NAV' || t === 'HEADER')) || (cs.overflowX === 'visible' && !recortado(e, w)))) { tocar(e, 'flex-wrap:wrap'); for (var k = 0; k < e.children.length; k++) tocar(e.children[k], 'min-width:0'); } if (cs.position === 'fixed' && (t === 'NAV' || t === 'HEADER') && e.scrollHeight > e.clientHeight + 4 && parseFloat(cs.top) <= 0) { tocar(e, 'position:sticky;top:0;height:auto;min-height:0'); } if ((cs.display === 'flex') && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && w <= 820 && t !== 'UL' && t !== 'NAV') { var hijos = [], sum = 0, cw = e.getBoundingClientRect().width, grandes = 0, q; for (var h = 0; h < e.children.length; h++) { q = e.children[h]; if (q.tagName === 'SCRIPT' || q.tagName === 'STYLE') continue; var qr = q.getBoundingClientRect(); if (qr.width <= 0) continue; hijos.push(qr.width); sum += qr.width; if ((q.textContent || '').trim().length >= 40 || q.querySelector('img,video,canvas,iframe')) grandes++; } if (hijos.length >= 2 && hijos.length <= 4 && cw <= w + 5 && sum >= cw * 0.8 && grandes === hijos.length && Math.max.apply(null, hijos) <= cw * 0.7) { tocar(e, 'flex-direction:column;align-items:stretch'); for (h = 0; h < e.children.length; h++) tocar(e.children[h], 'width:100%;max-width:100%;box-sizing:border-box;flex:none;margin-left:0;margin-right:0'); } } if (t === 'ASIDE' && (cs.position === 'sticky' || cs.position === 'fixed') && w <= 820 && e.getBoundingClientRect().width < w * 0.6) { tocar(e, 'position:static;height:auto;width:100%;max-width:100%'); } if (cs.display === 'grid' && cs.gridTemplateAreas !== 'none' && w <= 600 && cs.gridTemplateColumns.split(' ').length === 2) { tocar(e, 'grid-template-columns:100%;grid-template-areas:none'); for (var g = 0; g < e.children.length; g++) tocar(e.children[g], 'grid-area:auto'); } else if (cs.display === 'grid' && cs.gridTemplateAreas === 'none') { var cols = cs.gridTemplateColumns.split(' ').length; if (cols >= 3 && w <= 820) tocar(e, 'grid-template-columns:repeat(auto-fit,minmax(min(100%,' + (w <= 480 ? 150 : 220) + 'px),1fr))'); else if (cols === 2 && w <= 480) tocar(e, 'grid-template-columns:100%'); } } els = document.body.getElementsByTagName('*'); for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; r = e.getBoundingClientRect(); if (r.right > w + 1 && r.width > 0) lista.push(e); } for (i = 0; i < lista.length; i++) { e = lista[i]; t = e.tagName; cs = getComputedStyle(e); if (cs.position === 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue; if (recortado(e, w) && carrusel(e, cs)) continue; if (cs.display === 'flex' && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.children.length >= 2 && t !== 'UL') tocar(e, 'flex-wrap:wrap'); if (t === 'TABLE') tocar(e, 'display:block;overflow-x:auto;max-width:100%'); else tocar(e, 'max-width:100%;box-sizing:border-box'); } textos(w); if (ancho() > w + 6) { forzar(w); forzar(w); } var a = ancho(); if (a > w + 6) { var real = anchoReal(w); if (real <= w + 6) { tocar(d, 'overflow-x:hidden'); tocar(document.body, 'overflow-x:hidden'); } else d.style.zoom = String(+Math.max(MIN, w / real).toFixed(4)); } } function textos(w) { var els = document.body.getElementsByTagName('*'), i, j, e, t, cs, r, n, tiene, fs, disp, avail, need, ratio; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'svg' || t === 'IMG' || t === 'SELECT' || t === 'TEXTAREA' || t === 'INPUT') continue; tiene = false; for (j = 0; j < e.childNodes.length; j++) { n = e.childNodes[j]; if (n.nodeType === 3 && n.nodeValue.replace(/\s+/g, '').length > 1) { tiene = true; break; } } if (!tiene) continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; disp = cs.display; var sobra = (disp === 'inline' || disp === 'contents') ? (r.right > w + 1) : (e.scrollWidth > e.clientWidth + 2 || r.right > w + 1); if (!sobra || recortado(e, w + 99999)) continue; avail = (disp === 'inline') ? (w - Math.max(r.left, 0) - 8) : Math.min(e.clientWidth || r.width, w - Math.max(r.left, 0) - 4); need = (disp === 'inline') ? r.width : Math.max(e.scrollWidth, r.width); if (avail < 40 || need <= avail) continue; ratio = avail / need; fs = parseFloat(cs.fontSize); if (ratio >= 0.55 && fs * ratio * 0.97 >= 11) tocar(e, 'font-size:' + (fs * ratio * 0.97).toFixed(1) + 'px;overflow-wrap:anywhere'); else tocar(e, 'overflow-wrap:anywhere;word-break:break-word'); } } function forzar(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.right <= w + 2) continue; var css = 'max-width:100%;box-sizing:border-box;min-width:0'; if (t === 'IMG' || t === 'VIDEO') css += ';height:auto'; if (t === 'PRE') css += ';white-space:pre-wrap'; if (cs.display === 'flex' || cs.display === 'inline-flex') css += ';flex-wrap:wrap'; tocar(e, css); } } function ajustar() { try { if (!document.body) return; deshacer(); var w = W(); if (w > BASE) grande(w); else if (w <= 1100) pequena(w); } catch (x) {} } function pronto() { clearTimeout(t0); t0 = setTimeout(ajustar, 120); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustar); else ajustar(); window.addEventListener('load', function () { ajustar(); setTimeout(ajustar, 700); }); window.addEventListener('resize', pronto); window.addEventListener('orientationchange', pronto); })();</script></head>
+<body>
+    <header class="header">
+        <div class="menu container">
+            <a href="index.html" class="logo">
+                <img src="images/Horneando_tus_deseos.-removebg-preview.png" id="logo" width="100px" alt="Logo">
+            </a>
+            <input type="checkbox" id="menu_hamburguesa">
+            <label for="menu_hamburguesa" class="menu-icon">
+                <img src="images/menu.png" class="menu-icono" alt="Menu Icon">
+            </label>
+            <nav class="navbar">
+                <ul class="ul_links">
+                    <li class="li_links"><a href="index.html" class="link">Inicio</a></li>
+                    <li class="li_links"><a href="Cafes.html" class="link">Cafés</a></li>
+                    <li class="li_links"><a href="Pasteles.html" class="link">Pasteles</a></li>
+                    <li class="li_links"><a href="Postres.html" class="link">Postres</a></li>
+                    <li class="li_links"><a href="Bebidas.html" class="link">Bebidas</a></li>
+                    <li class="li_links"><a href="Encargo.html" class="link">Encargo</a></li>
+                    <li class="li_links"><a href="acerca de.html" class="link">Acerca de</a></li>
+                </ul>
+            </nav>
+            <div  class="theme-switcher">
+                <button id="theme-toggle">Modo Oscuro</button>
+            
+        
+        </div>
+    </header>
+
+    <section class="postres">
+
+        <div class="postres-content container">
+        <h2>Postres en Carlita Joya Pastelería</h2>
+        <p class="txt-postres">
+            A continuación te presentamos los postres que están disponibles en Carlita Joya Pastelería.
+        </p>
+        <h2>Tartaletas</h2>
+        <p class="txt-postres">
+    <div class="postres-group">
+        
+            <div class="postres-12">
+            <img src="images/Tartaleta-frutos-rojos-removebg-preview__1_-removebg-preview.png" alt="">
+            <h3>Frutas</h3>
+        <p>
+            Deléitate con nuestras tartaletas crujientes, rellenas de crema pastelera y decoradas con frutas frescas. Un postre delicioso y elegante en cada bocado.<br>
+           <br>
+           <b>
+            2 Personas
+            $4.00
+            <br>
+            4 Personas
+            $6.00
+        </b>
+        </p>
+    </div>
+        
+        
+    
+    <div class="postres-12">
+            <img src="images/Tartaleta-de-Limon-removebg-preview.png" alt="">
+            <h3>Limón</h3>
+            <p>
+                Deléitate con nuestras tartaletas de limón, que combinan una base crujiente con un relleno suave de crema de limón. 
+                Perfectamente equilibradas entre acidez y dulzura. <br>
+                <br>
+                <b>
+                    2 Personas
+                    $4.00
+                    <br>
+                    4 Personas
+                    $6.00
+                </b>
+            </p>
+    </div>
+        
+    
+    
+    
+    <div class="postres-1">
+            <img src="images/TartaletaChocolateFresa-removebg-preview.png" alt="">
+            <h3>Chocolate y Fresas</h3>
+            <p>
+                
+                Disfruta de nuestras tartaletas de fresa, con una base crujiente y relleno de crema suave. Coronadas con fresas frescas y jugosas. <br>
+                <br>
+                <b>
+                    2 Personas
+                    $5.00
+                    <br>
+                    4 Personas
+                    $6.00
+                </b>
+            </p>
+        
+            
+    </div>
+    
+        </section>
+    
+        <section class="postres">
+    
+            <div class="postres-content container">
+            <h2>TRES LECHES</h2>
+        <h2>Clásico</h2>
+        <div class="postres-group">
+            
+                <div class="postres-12">
+                <img src="images/treslechesindividual-removebg-preview.png" alt="">
+                <h3>Individual</h3>
+            <p>
+                Esponjoso empapado en tres tipos de leche, con crema batida y canela. ¡Un capricho perfecto en tamaño individual!<br>
+               <br>
+               <b>
+                1 Unidad
+                $1.50
+                <br>
+                2 Unidades
+                $2.80
+            </b>
+            </p>
+        </div>
+            
+            
+        
+        <div class="postres-123">
+                <img src="images/BandejaTresLechesClasisco-removebg-preview.png" alt="">
+                <h3>Mini Bandeja</h3>
+                <p>
+                    Delicioso tres leches en una mini bandeja: bizcocho esponjoso bañado en tres tipos de leche, con crema batida y canela. 
+                    Ideal para compartir o disfrutar en porciones pequeñas.<br>
+                    <br>
+                    <b>
+                        1 Unidad
+                        $4.00
+                        <br>
+                        2 Unidades
+                        $6.00
+                    </b>
+                </p>
+        </div>
+            
+        
+        
+        
+        <div class="postres-1">
+                <img src="images/BandejaGrandeTresLeches-removebg-preview.png" alt="">
+                <h3>Bandeja</h3>
+                <p>
+                    
+    Disfruta nuestra bandeja de tres leches: bizcocho esponjoso, bañado en tres tipos de leche, con crema suave y canela. <br>
+                    <br>
+                    <b>
+                        1 Unidad
+                        $13.00
+                        <br>
+                        2 Unidades
+                        $26.00
+                    </b>
+                </p>
+            
+                
+        </div>
+        
+            </section>
+    
+            <section class="postres">
+    
+                <div class="postres-content container">
+                <h2>BANDEJAS DE TRES LECHES</h2>
+           
+            <div class="postres-group">
+                
+                    <div class="postres-12">
+                    <img src="images/TresLechesChocolate-removebg-preview.png" alt="">
+                    <h3>Chocolate</h3>
+                <p>
+                    Disfruta nuestra bandeja de tres leches de chocolate: bizcocho de chocolate esponjoso, bañado en mezcla de tres leches, con crema suave y cacao.<br>
+                    Disponible solo por encargo.
+                    <br>
+                   <b>
+                    1 Unidad
+                    $20.00
+                    
+                </b>
+                </p>
+            </div>
+                
+                
+            
+            <div class="postres-1234">
+                    <img src="images/TresLimonLeche-removebg-preview.png" alt="">
+                    <h3>Limón</h3>
+                    <p>
+                        Disfruta nuestra bandeja de tres leches de limón: bizcocho esponjoso bañado en mezcla de tres leches, con crema suave y limón fresco.<br>
+                        Disponibles solo por encargo.
+                        <br>
+                        <b>
+                            1 Unidad
+                            $20.00
+                           
+                        </b>
+                    </p>
+            </div>
+                
+            
+            
+            
+            <div class="postres-14">
+                    <img src="images/TresLechesFruta-removebg-preview.png" alt="">
+                    <h3>Frutas</h3>
+                    <p>
+                        
+                        Deléitate con nuestra bandeja de tres leches con fruta: bizcocho esponjoso, bañado en tres tipos de leche, con frutas frescas y crema suave. <br>
+                        Disponibles solo por encargo.
+                    
+                        <br>
+                        <b>
+                        
+                            1 Unidad
+                            $17.00
+                            
+                        </b>
+                    </p>
+                
+                    
+            </div>
+            
+                </section>
+    
+                <section class="postres">
+    
+                    <div class="postres-content container">
+                    <h2>OTROS POSTRES</h2>
+               
+                <div class="postres-group">
+                    
+                        <div class="postres-125">
+                        <img src="images/CupcakesCaja-removebg-preview.png" alt="">
+                        <h3>Caja de Cupcakes</h3>
+                    <p>
+                        
+    Disfruta nuestra caja de cupcakes de chocolate: esponjosos, con un glaseado cremoso y delicioso. Ideal para cualquier celebración. ¡Ordena la tuya ya!<br>
+                        Disponible solo por encargo.
+                        <br>
+                       <b>
+                        18 Unidad
+                        $20.00
+                        
+                    </b>
+                    </p>
+                </div>
+                    
+                    
+                
+                <div class="postres-126">
+                        <img src="images/CajaBrownies-removebg-preview.png" alt="">
+                        <br>
+                        <br>
+                        <h3>Caja de Brownies</h3>
+                        <p>
+                            Disfruta de una caja de brownies de chocolate: deliciosos, suaves y llenos de sabor. Perfectos para endulzar cualquier momento. ¡Ordena ahora!<br>
+                            Disponibles solo por encargo.
+                            <br>
+                            <b>
+                                12 Unidades
+                                $20.00
+                               
+                            </b>
+                        </p>
+                </div>
+                    
+                
+                
+                
+                <div class="postres-127">
+                        <img src="images/Alfajores-removebg-preview.png" alt="">
+                        <br>
+                        <br>
+                        <h3>Caja Alfajores</h3>
+                        <p>
+                            
+                            Saborea nuestra caja de alfajores: rellenos de dulce de leche y cubiertos de chocolate. Perfectos para cualquier ocasión. ¡Compra la tuya hoy!<br>
+                            Disponibles solo por encargo.
+                        
+                            <br>
+                            <b>
+                            
+                                20 Unidades
+                                $20.00
+                                
+                            </b>
+                        </p>
+                    
+                        </div>
+                    </div>
+                    <br>
+                    <br>
+                    <p><b>Encarga aquí</b></p>
+<a href="Encargo.html" class="btn-1">Más Información</a>
+
+
+
+                    </div>
+                    <br>
+                    <center>Esta página es únicamente con fines educativos<h1></h1></center><h1>
+                </div>
+                </div>
+                
+                    </section>
+                    <script>
+                        const themeToggle = document.getElementById('theme-toggle');
+                        const currentTheme = localStorage.getItem('theme') || 'light';
+                    
+                        if (currentTheme === 'dark') {
+                            document.documentElement.setAttribute('data-theme', 'dark');
+                            themeToggle.textContent = 'Modo Claro';
+                        }
+                    
+                        themeToggle.addEventListener('click', function() {
+                            const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                            document.documentElement.setAttribute('data-theme', theme);
+                            localStorage.setItem('theme', theme);
+                            themeToggle.textContent = theme === 'dark' ? 'Modo Claro' : 'Modo Oscuro';
+                        });
+                    </script>
+</body>
+</html>

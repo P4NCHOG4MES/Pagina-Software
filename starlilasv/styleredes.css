@@ -1,0 +1,18 @@
+.social-media img {
+    width: 25px; /* Ajusta este valor según el tamaño deseado */
+    height: auto;
+    vertical-align: middle;
+    margin-right: 10px; /* Espacio entre el logo y el texto */
+}
+
+.social-media a {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px; /* Espacio entre cada enlace */
+    text-decoration: none;
+    color: inherit;
+}
+
+.social-media a:hover {
+    opacity: 0.8; /* Efecto de hover para los enlaces */
+}

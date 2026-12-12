@@ -1,0 +1,119 @@
+/* Cartelera */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+
+.movie-container {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    max-width: 800px;
+    width: 100%;
+    margin-top: 120px;
+}
+
+.additional-container {
+    margin-top: 40px;
+}
+
+.movie-image {
+    width: 300px;
+    height: auto;
+}
+
+.movie-details {
+    padding: 20px;
+    flex: 1;
+}
+
+.movie-title {
+    margin: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.movie-category,
+.movie-duration,
+.movie-seats {
+    margin: 10px 0;
+    font-size: 18px;
+    color: black;
+}
+
+.movie-schedule p {
+    margin: 10px 0 5px;
+    font-size: 18px;
+    color: #555;
+}
+
+.movie-schedule ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.movie-schedule ul li {
+    background-color: #eee;
+    padding: 5px;
+    margin: 5px 0;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.highlight-orange {
+    background-color: orange;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.highlight-purple {
+    background-color: #4e237d;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+.highlight-grey-white {
+    background-color: #d3d3d3;
+    color: white;
+    padding: 2px 5px;
+    border-radius: 4px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit; 
+}
+
+.movie-schedule ul {
+    padding: 0;
+    margin: 0;
+    list-style-type: none; 
+}
+
+.movie-schedule ul li {
+    margin: 5px 0;
+}
+
+.movie-schedule ul li a {
+    display: block;
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 4px;
+    text-align: center;
+    color: #333; 
+}
+
+.movie-schedule ul li a:hover {
+    background-color: #ddd; 
+}

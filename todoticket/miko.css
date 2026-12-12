@@ -1,0 +1,242 @@
+/*registro para la compra del usuario*/
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    --primary-color: #c0c0c0;
+    --secondary-color: #ffffff;
+}
+/*imagen de fondo*/
+body{
+    background: rgba( 0, 0, 0, 0.2) 
+    url(https://www.prensalibre.com/wp-content/uploads/2023/06/young-miko-guatemala-3.jpeg?quality=52) center/cover no-repeat
+    fixed;
+}
+
+a{
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/*posicion*/
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100vh; /*Espacio*/
+    padding: 1rem;
+}
+/*margen*/
+.login-wrapper{
+    position: relative;
+    padding: 0rem 4rem 4rem; /*tamaño del contendor*/
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 15px;
+    backdrop-filter: blur(25px) ;/*transparencia*/
+    box-shadow: 0px 0px 10px 2px rgba(255, 255, 255, 0.2);
+    color: rgb(255, 255, 255)
+}
+
+/*diseño del login o inicio de sección*/
+.login-header {
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    align-items: center;
+    justify-content: center;
+    padding: .7rem .7rem;/* tamaño del texto encabezado*/
+    transform: translateX(-50%);
+    border-radius: 0 0 20px 20px;
+    background-color: rgb(3, 13, 103);/*encerar el login*/
+    color: rgb(255, 255, 255);
+    font-size: clamp(2rem, 1vw, 2rem);
+    white-space:nowrap; /*texto en la misma linea*/
+    flex-shrink: 0;
+}
+
+.login-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -30px;
+    width: 30px;
+    height: 30px;
+    border-top-right-radius: 50%;
+    background: transparent;
+    box-shadow: 11.5px 0 0 0 rgb(3, 13, 103);
+}
+
+.login-header::after{
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -30px;
+    width: 30px;
+    height: 30px;
+    border-top-left-radius: 50%;
+    background: transparent;
+    box-shadow: -11.5px 0 0 0 rgb(3, 13, 103);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: clamp(0.5rem, 3vw, 3rem);
+    font-size: clamp(0.8rem, 3vw, 1rem);
+    gap: 1rem;
+}
+
+/*estilo de los botones*/
+.input-wrapper {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+/*color de botones*/
+/*color de botones*/
+.input-field,
+.select-field {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 30px;
+    outline: none;
+    background: transparent;
+    color: rgb(255, 255, 255);
+    border: 1px solid var(--primary-color);
+}
+
+/*estilo para select*/
+.select-field {
+    -webkit-appearance: none; /* Safari y Chrome */
+    -moz-appearance: none; /* Firefox */
+    appearance: none; /* Para otros navegadores */
+    padding-right: 1.5rem; /* Espacio para la flecha personalizada */
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4 5"><path fill="%23fff" d="M2 5L0 3h4z"/></svg>'); /* Flecha hacia arriba */
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    background-size: 0.5rem auto;
+}
+
+
+/*posicion de texto*/
+.label {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    transition: 0.2s;
+}
+
+.input-field:focus ~ .label,
+.input-field:valid ~ .label,
+.select-field:focus ~ .label,
+.select-field:valid ~ .label {
+    top: 0;
+    left: 0;
+    padding: 0 10px;
+    border-radius: 30px;
+    background-color: rgb(3, 13, 103);
+    color: #ffffff;
+}
+
+/*estrectura del pasword*/
+.login-check {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.forgot {
+    font-size: clamp(0.7rem, 2vw, 0.8rem);
+}
+/*estilo del login*/
+.input-login {
+    width: 100%;
+    padding: 0.6rem;
+    border: none;
+    border-radius: 30px;
+    background: #57739a;
+    font-size: clamp(1rem, 3vw, 1.3rem);
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.input-login:hover {
+    background: var(--secondary-color);
+}
+
+.register {
+    text-align: center;
+}
+
+.register a {
+    font-weight: 500;
+}
+
+/*posición del formulario*/
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100%;
+    width: 100%;
+    margin-top: 100px;
+}
+
+/*alineación de elementos*/
+
+.contenedor {
+    margin-top: 1rem;
+    display: grid;
+    place-items: center;
+    margin-bottom: 1rem;
+}
+
+.contenedor_label {
+    background-color: rgb(255, 255, 255);
+    width: 80px;
+    height: 80px;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+img{
+    justify-content: space-around;
+    align-items: flex-start;
+    border: 1rem solid;
+    width: 60rem;
+    height: 20rem;
+    margin-right: 10rem;
+    margin-top: 10rem;
+    margin-left: 6rem;
+}
+
+#purchaseDate{
+    opacity: 0;
+    display: none;
+}
+.label1{
+    display: none;
+}
+
+select{
+    color: #ffffff;
+    font-size: 16px;
+}
+
+option{
+    background: black;
+}

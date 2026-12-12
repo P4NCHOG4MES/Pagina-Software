@@ -1,0 +1,139 @@
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+header {
+    background-image: linear-gradient(to right, #1E88E5, #03A9F4); /* Gradiente celeste */
+    color: white;
+    padding: 30px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+header img {
+    max-height: 80px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav li {
+    margin: 0 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 400;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: antiquewhite;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: antiquewhite; /* Fondo blanco para secciones */
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+section h1 {
+    font-size: 28px;
+    color: #333;
+    border-bottom: 2px solid #1E88E5; /* Línea celeste */
+    padding-bottom: 10px;
+}
+
+.producto {
+    display: flex;
+    justify-content: start;
+    margin: 15px 0;
+    align-content: stretch;
+    align-items: start;
+    flex-direction: column;
+}
+
+.producto img {
+    width: 100px;
+    height: auto;
+    margin-right: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+section p {
+    font-size: 18px;
+    color: #555;
+}
+
+button {
+    gap: center;
+    background: #00796b; /* Verde celeste */
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background: #004d40; /* Verde más oscuro al pasar el mouse */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #b2ebf2; /* Borde celeste claro */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #b2ebf2; /* Fondo celeste para encabezados */
+}
+
+footer {
+    background-color: #f1f1f1;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+
+footer p {
+    margin: 0;
+    color: #333;
+}

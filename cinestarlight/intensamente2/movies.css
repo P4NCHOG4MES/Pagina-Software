@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 80px;
+}
+
+nav {
+    background: white;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+label.logo {
+    color: #4e237d;
+    font-size: 35px;
+    line-height: 80px;
+    padding: 0 100px;
+    font-weight: bold;
+}
+
+nav ul {
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+
+nav ul li a {
+    color: #ff2222;
+    font-size: 17px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+nav ul li a.active, nav ul li a:hover {
+    background: #eaeaea;
+    transition: .5s;
+}
+
+.book {
+    width: 90%;
+    display: flex;
+    margin-top: 20px;
+}
+
+.book .left {
+    width: 30%;
+    position: relative;
+}
+
+.book .left img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book .left .cont {
+    padding: 10px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.book .left .cont h6 {
+    font-size: 16px;
+    color: #ff2222;
+}
+
+.book .left .cont p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.book .right {
+    width: 70%;
+    padding-left: 20px;
+}
+
+.head_time {
+    margin-top: 20px;
+}
+
+.head_time h1 {
+    font-size: 28px;
+    color: #333;
+}
+
+.head_time h6 {
+    font-size: 18px;
+    color: #4e237d;
+    margin-bottom: 10px;
+}
+
+.head_time .time {
+    display: flex;
+    align-items: center;
+}
+
+.head_time .time h6 {
+    font-size: 16px;
+    color: #666;
+    margin-right: 10px;
+}
+
+.month {
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.head_time .time button {
+    background: #ff2222;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: -8px;
+}
+
+.line-separator {
+    height: 1px;
+    background: #ccc;
+    margin: 20px 0;
+}
+
+.date_type .card_month {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.card_month li {
+    list-style: none;
+    text-align: center;
+}
+
+.date_point {
+    display: block;
+    padding: 10px;
+    background: #eaeaea;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.date_point:hover {
+    background: #4e237d;
+    color: white;
+}
+
+.movie-container {
+    width: 800px;
+    height: 200px;
+    margin-left: 380px;
+    margin-top: -720px;
+    background: #f3f3f3;
+    padding: 20px;
+    border-radius: 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.movie-details {
+    margin-bottom: 20px;
+}
+
+.movie-duration, .movie-category, .movie-seats, .movie-schedule {
+    margin-bottom: 10px;
+}
+
+.highlight {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 50%;
+    background: #eaeaea;
+    text-align: center;
+    line-height: 30px;
+    min-width: 30px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.highlight-orange {
+    background: orange;
+    color: white;
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+
+.highlight-purple {
+    background: purple;
+    color: white;
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+
+.highlight-grey-white {
+    background: grey;
+    color: white;
+    border-radius: 5px;
+    padding: 2px 5px;
+}
+
+.movie-schedule ul {
+    display: flex;
+    gap: 10px;
+}
+
+.movie-schedule ul li a {
+    text-decoration: none;
+    color: #333;
+    background: #eaeaea;
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: relative;
+    top: 20px;
+}
+
+.movie-schedule ul li a:hover {
+    background: #ff2222;
+    color: white;
+}
+
+
+.time-btn {
+    text-decoration: none;
+    color: #333;
+    background: #eaeaea;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.time-btn:hover {
+    background: #ff2222;
+    color: white;
+}
+
+.time-btn.selected {
+    background: #ff2222;
+    color: white;
+}
+
+.h6_active {
+    background: #4e237d;
+    color: white;
+}
+
+.selected {
+    background: #4e237d;
+    color: white;
+}
+
+.movie-details {
+    margin-bottom: 20px;
+    position: relative;
+}
+
+#buy-button {
+    display: none; 
+    background: #ff2222;
+    color: white;
+    border: none;
+    padding: 15px 30px; /* Tamaño aumentado del botón */
+    border-radius: 5px;
+    cursor: pointer;
+    position: absolute; /* Permite el posicionamiento del botón */
+    right: 20px; /* Ajusta el valor según lo necesites */
+    top: 20px; /* Ajusta el valor según lo necesites */
+    font-size: 16px; /* Tamaño del texto del botón */
+    transition: opacity 0.5s ease, transform 0.5s ease; 
+    opacity: 0; 
+    transform: scale(0.8); 
+}
+
+#buy-button:hover {
+    background: #7c1616;
+}
+
+#buy-button.show {
+    display: block; 
+    opacity: 1; 
+    transform: scale(1); 
+    animation: fadeIn 0.5s ease forwards; 
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#buy-button.hide {
+    animation: fadeOut 0.5s ease forwards;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
+
+#buy-button i {
+    font-size: 20px;
+}
+
+/* === Menú adaptable (DSW) === */
+@media (max-width: 900px) {
+  body { margin-top: 64px; }
+  nav { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; }
+  label.logo { font-size: 22px; line-height: 64px; padding: 0 6px; white-space: nowrap; }
+  nav ul { float: none; margin: 0; display: flex; flex-wrap: nowrap; }
+  nav ul li { line-height: 64px; margin: 0 1px; }
+  nav ul li:nth-child(3) { display: none; }
+  nav ul li a { font-size: 13px; padding: 6px 8px; }
+}
+@media (max-width: 520px) {
+  label.logo { font-size: 16px; padding: 0 4px; }
+  nav ul li a { font-size: 11px; padding: 5px 6px; }
+}

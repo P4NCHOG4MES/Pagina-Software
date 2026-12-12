@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 80px;
+}
+
+nav {
+    background: white;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+}
+
+label.logo {
+    color: #4e237d;
+    font-size: 35px;
+    line-height: 80px;
+    padding: 0 100px;
+    font-weight: bold;
+}
+
+nav ul {
+    float: right;
+    margin-right: 20px;
+}
+
+nav ul li {
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+}
+
+nav ul li a {
+    color: #ff2222;
+    font-size: 17px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+}
+
+nav ul li a.active, nav ul li a:hover {
+    background: #eaeaea;
+    transition: .5s;
+}
+
+.book {
+    width: 90%;
+    margin-top: 20px;
+}
+
+.book .left {
+    width: 20%;
+    position: relative;
+    margin-top: 180px;
+}
+
+.book .left img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book .left .cont {
+    padding: 10px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    margin-top: 5px;
+}
+
+.book .left .cont h6 {
+    font-size: 16px;
+    color: #ff2222;
+}
+
+.book .left .cont p {
+    font-size: 14px;
+    color: #666;
+    padding: 2px 5px;
+}
+
+.book .right {
+    width: 70%;
+    padding-left: 0px;
+    margin-top: -805px;
+}
+
+.head_time h6 {
+    font-size: 18px;
+    color: #4e237d;
+}
+
+.head_time .time h6 {
+    font-size: 16px;
+    color: #666;
+    margin-right: 10px;
+}
+
+.time button {
+    background: #ff2222;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.line-separator {
+    height: 1px;
+    width: 1250px;
+    background: #ccc;
+    margin: 15px 0;
+}
+
+.highlight-orange {
+    background: orange;
+    color: white;
+    margin-top: 100px;
+    border-radius: 5px;
+    padding: 2px 8px;
+}
+
+.highlight-purple {
+    background: purple;
+    color: white;
+    border-radius: 5px;
+    padding: 2px 6px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.highlight-grey-white {
+    background: grey;
+    color: white;
+    border-radius: 5px;
+    padding: 2px 5px;
+    display: inline-block;
+}
+
+.highlight-circle {
+    display: inline-block;
+    margin-top: 5px;
+    margin-left: 20px;
+    margin-right: -19px;
+}
+
+/*STEPS*/
+
+.steps-container {
+    width: 900px;
+    height: 692px;
+    margin: 0px auto;
+    margin-left: 350px;
+    padding: 20px;
+    background: #f9f9f9;
+    position: relative;
+}
+
+.step {
+    margin-bottom: 20px;
+}
+
+.step h2 {
+    font-size: 24px;
+    color: #4e237d;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.step-content {
+    height: 600px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.step-content h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.step-content p {
+    font-size: 16px;
+    color: #ff2222;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.steps-footer {
+    margin-top: -80px;
+    margin-left: 530px;
+    font-size: 16px;
+    color: #666;
+    padding: 10px 0;
+}
+
+.footer-text {
+    margin-bottom: 5px;
+    font-size: 12px;
+}
+
+.total-text {
+    font-weight: bold;
+    color: #4e237d;
+    font-size: 19px;
+}
+
+/* Estilo del container de pago */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.form-container img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.card-images {
+    margin: 10px 0;
+}
+
+.submit-btn {
+    background-color: #ff2222;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+}
+.submit-btn:hover {
+    background-color: #be1212;
+}
+
+/* Estilo para mostrar mensajes de error en el campo de fecha de expiración */
+
+.form-group input {
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.form-group.invalid input {
+    border-color: red;
+}
+
+.form-group.invalid .error-message {
+    color: red;
+    font-size: 12px;
+}
+
+/* === Adaptación a cualquier pantalla (DSW) === */
+.book .left { max-width: 246px; }
+@media (min-width: 1301px) {
+  .steps-container { margin-left: calc(5vw + 280px); }
+}
+@media (max-width: 1300px) {
+  .book { width: 92%; margin: 10px auto 0; }
+  .book .left { width: min(280px, 70%); max-width: none; margin: 100px auto 0; }
+  .book .right { width: 100%; margin-top: 14px; padding: 0 6px; box-sizing: border-box; text-align: center; }
+  .steps-container { width: 94%; max-width: 900px; height: auto; margin: 16px auto; padding: 14px; box-sizing: border-box; }
+  .step-content { height: auto; min-height: 0; }
+}
+
+/* === Menú adaptable (DSW) === */
+@media (max-width: 900px) {
+  body { margin-top: 64px; }
+  nav { height: 64px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; }
+  label.logo { font-size: 22px; line-height: 64px; padding: 0 6px; white-space: nowrap; }
+  nav ul { float: none; margin: 0; display: flex; flex-wrap: nowrap; }
+  nav ul li { line-height: 64px; margin: 0 1px; }
+  nav ul li:nth-child(3) { display: none; }
+  nav ul li a { font-size: 13px; padding: 6px 8px; }
+}
+@media (max-width: 520px) {
+  label.logo { font-size: 16px; padding: 0 4px; }
+  nav ul li a { font-size: 11px; padding: 5px 6px; }
+}
+
+.line-separator { width: 100%; max-width: 1250px; }

@@ -1,0 +1,370 @@
+:root{
+    --pink:#1f008f;
+}
+
+*{
+    margin:0; padding:0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none; border:none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+section{
+    padding:2rem 9%;
+}
+
+.heading{
+    text-align: center;
+    font-size: 4rem;
+    color:#333;
+    padding:1rem;
+    margin:2rem 0;
+    background:rgba(255, 51, 153,.05);
+}
+
+.heading span{
+    color:var(--pink);
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background:#333;
+    color:#fff;
+    padding:.9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.btn:hover{
+    background:var(--pink);
+}
+
+.navegacion{
+	width: 1000px;
+	margin: 30px auto;
+	background: #fff;
+}
+
+.navegacion ul{
+	list-style: none;
+}
+
+.menu > li{
+	position: relative;
+	display: inline-block;
+}
+
+.menu > li > a{
+	display: block;
+	padding: 15px 20px;
+	color: #353535;
+	font-family: 'Open sans';
+	text-decoration: none;
+    font-size: 25px;
+}
+
+.menu li a:hover{
+	color: #CE7D35;
+	transition: all .3s;
+}
+
+/* Submenu*/
+
+
+
+
+.submenu{
+	position: absolute;
+	background: #333333;
+	width: 120%;
+	visibility: hidden;
+	opacity: 0;
+	transition: opacity 1.5s;
+    cursor: pointer;
+}
+
+.submenu li a{
+	display: block;
+	padding: 15px;
+	color: #fff;
+	font-family: 'Open sans';
+	text-decoration: none;
+    font-size: 15px;
+}
+
+.menu li:hover .submenu{
+	visibility: visible;
+	opacity: 1;
+}
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background:url(../images/home-bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.home .content{
+    max-width: 200rem;
+align-self: center;
+
+background-color: rgb(30, 40, 85);
+}
+
+.home .content h3{
+    font-size: 6rem;
+    color:#fff;
+    align-content: center;
+}
+
+.home .content span{
+    font-size: 3.5rem;
+    color:var(--pink);
+    padding:1rem 0;
+    line-height: 1.5;
+}
+
+.home .content p{
+    font-size: 1.8rem;
+    color: #fff;
+    padding:1rem 0;
+    line-height: 1.5;
+    text-transform: none;
+    
+    margin: 10px;
+}
+.about .sub{
+    font-size: 4.5rem;
+    color: green;
+}
+.about .subt{
+    font-size: 3.5rem;
+    color: rgb(9, 79, 107);
+}
+
+.about .row{
+    display: flex;
+    align-items: center;
+    gap:2rem;
+    flex-wrap: wrap;
+    padding:2rem 0;
+    padding-bottom: 3rem;
+}
+
+.about .row .video-container{
+    flex:1 1 40rem;
+    position: relative;
+}
+
+.about .row .video-container video{
+    width:100%;
+    border:1.5rem solid #fff;
+    border-radius: .5rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    height: 100%;
+    object-fit: cover;
+}
+
+.about .row .video-container h3{
+    position: absolute;
+    top:50%; transform: translateY(-50%);
+    font-size: 3rem;
+    background:#fff;
+    width:100%;
+    padding:1rem 2rem;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+
+.about .row .content{
+    flex:1 1 40rem;
+}
+
+.about .row .content h3{
+    font-size: 3rem;
+    color:#333;
+}
+
+.about .row .content p{
+    font-size: 1.5rem;
+    color:#999;
+    padding:.5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+
+
+.año .sub{
+    font-size: 4.5rem;
+    color: green;
+}
+.año .subt{
+    font-size: 3.5rem;
+    color: rgb(9, 79, 107);
+}
+
+.año .row{
+    display: flex;
+    align-items: center;
+    gap:2rem;
+    flex-wrap: wrap;
+    padding:2rem 0;
+    padding-bottom: 3rem;
+}
+
+.año .row .video-container{
+    flex:1 1 40rem;
+    position: relative;
+}
+
+.año .row .video-container video{
+    width:100%;
+    border:1.5rem solid #fff;
+    border-radius: .5rem;
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+    height: 100%;
+    object-fit: cover;
+}
+
+.año .row .video-container h3{
+    position: absolute;
+    top:50%; transform: translateY(-50%);
+    font-size: 3rem;
+    background:#fff;
+    width:100%;
+    padding:1rem 2rem;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+
+.año .row .content{
+    flex:1 1 40rem;
+}
+
+.año .row .content h3{
+    font-size: 3rem;
+    color:#333;
+}
+
+.año .row .content p{
+    font-size: 1.5rem;
+    color:#999;
+    padding:.5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+
+
+
+
+ .credit{
+    text-align: center;
+    padding:1.5rem;
+    margin-top: 1.5rem;
+    padding-top: 2.5rem;
+    font-size: 2rem;
+    color:#333;
+    border-top: .1rem solid rgba(0,0,0,.1);
+    padding-bottom: 9rem;
+}
+.credit span{
+    color:var(--pink);
+}
+
+.contenedor{
+    width: 1150px;
+    height: 500px;
+    border: 0px transparent;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-size: cover;
+
+    
+    
+}
+.contenedor figure{
+   position: relative;
+   height: 600px;
+   width: 655px;
+   overflow: hidden;
+   border-radius: 6px;
+   box-shadow: 0px 15px 25px rgba(0,0,0,0,50);
+   cursor: pointer;
+   padding-left: 15px;
+   
+    
+}
+.contenedor figure img{
+    width: 100%;
+    height: 100%;
+    transition: all 500ms ease-out;
+
+}
+.contenedor figure .capa{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #54c0e0;
+    transition: all 500ms ease-out;
+   opacity: 0;
+    visibility: hidden;
+    text-align: center;
+}
+.contenedor figure:hover > .capa{
+    opacity: 1;
+    visibility: visible;
+
+}
+.contenedor figure:hover > .capa h3{
+margin-top: 200px;
+margin-bottom: 25px;
+
+}
+.contenedor figure:hover > .capa img{
+    transform: scale(1.3);
+
+}
+.contenedor figure .capa h3{
+color: white;
+font-weight: 5000;
+margin-bottom: 120px;
+transition: all 500ms ease-out;
+margin-top: 120px;
+
+}
+
+
+
+
+.neon{
+    font-size: 8em;
+    font-weight: 500;
+    color: white;
+    text-shadow: 0 0 5px #03e9f4, 0 0 25px #03e9f4, 0 0 50px #03e9f4, 0 0 100px #03e9f4 ;
+    letter-spacing: 5px;
+    
+    text-transform: uppercase;
+    transition: 0ms;
+    
+    
+    
+}
+

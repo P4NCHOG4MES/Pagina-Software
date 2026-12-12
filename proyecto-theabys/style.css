@@ -1,0 +1,446 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:'Raleway', sans-serif;
+  text-decoration: none;
+  list-style: none;
+  scroll-behavior: smooth;
+}
+
+body{
+  background: var(--bg-color);
+  color: var(--text-color);
+  background-color: #fdc3e7;
+}
+
+header{
+  position: absolute;
+  width: 100%;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: transparent;
+}
+.logo{
+  font-size: 30px;
+}
+.navbar{
+  display: flex;
+}
+.navbar a{
+color: var(--text-color);
+font-size: 2rem;
+font-weight: 600;
+padding: 5px 10px;
+margin: 2px 25px;
+border-bottom: 2px solid transparent;
+transition: all .40s ease;
+color: #0e0d0d;
+
+}
+
+:root{
+  --verde:#f86262;
+  --blanco:#050505;
+  --rojo:#272626;
+  --oscuro:#000;
+  --titulos:'Arima Madurai',cursive;
+  --parrafos:'Mulish', sans-serif;
+ 
+
+}
+
+/*encabezado*/
+
+body{
+overflow-x: hidden;
+
+}
+
+
+.contenedor-nosotros{
+   
+  padding-top: 3rem;
+}
+@media(min-width: 768px) {
+  .contenedor-nosotros{
+      display: flex;
+       justify-content: space-between;
+  }  
+}
+.texto-nosotros, .imagenes-nosotros{
+ 
+  flex: 0 0 calc(50% - 1rem) ;
+}
+.texto-nosotros .bienvenida{
+  font-size: 4rem;
+  color: var(--verde);
+  text-align: center;
+  position: relative;
+  top: 90px;
+  left: 100px;
+}
+@media(min-width: 768px) {
+  .texto-nosotros .bienvenida{
+      text-align: left;
+  }
+}
+.texto-nosotros h1{
+  font-size: 5rem;
+  text-align: center;
+  position: relative;
+  top: 90px;
+  left: 100px;
+}
+@media(min-width: 768px) {
+  .texto-nosotros h1{
+      text-align: left;
+  }
+}
+.texto-nosotros p{
+  font-size: 2rem;
+  text-align: center;
+  position: relative;
+  top: 110px;
+  left: 100px;
+}
+@media(min-width: 768px) {
+  .texto-nosotros p{
+      text-align: justify;
+  }
+}
+
+.texto-pasteles .entrada {
+  font-size: 4rem;
+  position: relative;
+  top: 170px;
+  left: 400px;
+
+
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style-type: none;
+  text-decoration: none;
+}
+
+:root {
+  --primary: #66d4f0;
+  --white: #fffefe;
+  --bg: #fdc3e7;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: "Montserrat", sans-serif;
+  scroll-behavior: smooth;
+}
+
+@media (min-width: 1440px) {
+  html {
+    zoom: 1.5;
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    zoom: 1.7;
+  }
+}
+
+@media (min-width: 3860px) {
+  html {
+    zoom: 2.5;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 1.3rem;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 1rem;
+  background: #333131;
+  transition: all 0.5s ease-in-out;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #222224;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5efef;
+}
+
+body {
+  font-size: 1.6rem;
+  background: var(--bg);
+}
+
+.container {
+  max-width: 124rem;
+  padding: 0 1rem;
+  margin: 0 auto;
+  position: relative;
+  top: 6rem;
+
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section-heading {
+  font-size: 3rem;
+  color: var(--primary);
+  padding: 2rem 0;
+}
+
+#tranding {
+  padding: 4rem 0;
+}
+
+@media (max-width:1440px) {
+  #tranding {
+    padding: 7rem 0;
+  }
+}
+
+#tranding .tranding-slider {
+  height: 52rem;
+  padding: 2rem 0;
+  position: relative;
+}
+
+@media (max-width:500px) {
+  #tranding .tranding-slider {
+    height: 45rem;
+  }
+}
+
+.tranding-slide {
+  width: 37rem;
+  height: 42rem;
+  position: relative;
+}
+
+@media (max-width:500px) {
+  .tranding-slide {
+    width: 28rem !important;
+    height: 36rem !important;
+  }
+  .tranding-slide .tranding-slide-img img {
+    width: 28rem !important;
+    height: 36rem !important;
+  }
+}
+
+.tranding-slide .tranding-slide-img img {
+  width: 37rem;
+  height: 42rem;
+  border-radius: 2rem;
+  object-fit: cover;
+}
+
+.tranding-slide .tranding-slide-content {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.tranding-slide-content .food-price {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  color: #383232;
+}
+
+.tranding-slide-content .tranding-slide-content-bottom {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+  color: #383232; 
+}
+
+.food-rating {
+  padding-top: 1rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.rating ion-icon {
+  color: var(--primary);
+}
+
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right {
+  display: none;
+}
+
+.tranding-slider-control {
+  position: relative;
+  bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tranding-slider-control .swiper-button-next {
+  left: 58% !important;
+  transform: translateX(-58%) !important;
+}
+
+@media (max-width:990px) {
+  .tranding-slider-control .swiper-button-next {
+    left: 70% !important;
+    transform: translateX(-70%) !important;
+  }
+}
+
+@media (max-width:450px) {
+  .tranding-slider-control .swiper-button-next {
+    left: 80% !important;
+    transform: translateX(-80%) !important;
+  }
+}
+
+@media (max-width:990px) {
+  .tranding-slider-control .swiper-button-prev {
+    left: 30% !important;
+    transform: translateX(-30%) !important;
+  }
+}
+
+@media (max-width:450px) {
+  .tranding-slider-control .swiper-button-prev {
+    left: 20% !important;
+    transform: translateX(-20%) !important;
+  }
+}
+
+.tranding-slider-control .slider-arrow {
+  background: var(--white);
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  left: 42%;
+  transform: translateX(-42%);
+  filter: drop-shadow(0px 8px 24px rgb(252, 252, 255));
+}
+
+.tranding-slider-control .slider-arrow ion-icon {
+  font-size: 2rem;
+  color: s#18181a;
+}
+
+.tranding-slider-control .slider-arrow::after {
+  content: '';
+}
+
+.tranding-slider-control .swiper-pagination {
+  position: relative;
+  width: 15rem;
+  bottom: 0.5rem;
+  
+}
+
+.tranding-slider-control .swiper-pagination .swiper-pagination-bullet {
+  filter: drop-shadow(0px 8px 24px rgba(18, 28, 53, 0.1));
+}
+
+.tranding-slider-control .swiper-pagination .swiper-pagination-bullet-active {
+  background: var(--primary);
+}
+
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.button{
+  display: flex;
+}
+
+
+.btn{
+  text-decoration: none;
+  padding: 20px 50px;
+  margin: 30px;
+  background: #7e5176;
+  color: #fffcfc;
+  border-radius: 50px;
+  transition: transform 0.3s ease;
+  position: relative;
+  bottom: 8.5rem;
+}
+
+.pie-pagina{
+  margin-top: 2rem;
+  background-color: rgb(20,20,20);
+  padding: 1rem;
+}
+@media(min-width:768px){
+  .contenedor-piepagina{
+      display: flex;
+      justify-content: space-between;
+  }
+
+
+}
+.info{
+  flex: 0 0 calc(20% - 0.5rem);
+  margin-bottom: 0.5rem;
+}
+.info h3, .info p{
+  color: white;
+  text-align: center;
+}
+.info h3{
+  font-size: 1.5rem;
+}
+.info p{
+  font-size: 1.5rem;
+}
+
+
+.redes-pie{
+  text-align: center;
+}
+.info input[type="email"]{
+  font-family: var(--parrafos);
+  display: inline-block;
+  margin-bottom: 2rem;
+  padding: 0.5rem;
+  border-radius: 5px;
+  outline: none;
+  width: 100%;
+}
+
+
+.info input[type="submit"]{
+  padding: .1rem 2rem;
+  font-size: 1rem;
+  border-radius: 0;
+}
+.footer{
+  text-align: center;
+  background-color: black;
+  color: rgb(255, 255, 255);
+  padding: 1rem;
+  font-size: 1.5rem;
+}
+

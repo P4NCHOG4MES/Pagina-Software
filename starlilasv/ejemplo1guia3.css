@@ -1,0 +1,55 @@
+label {
+    display: block;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    color: #FF5400;
+}
+
+form{
+    margin: auto; /*Con esto centramos el contenido del formulario*/
+    width: 400px;
+    padding: 10px;
+}
+
+input, textarea {
+    width:380px;
+    height: 30px;
+    background: #EFEFEF;
+    border: 2px solid #B3B3B0;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 12px;
+    font-family: Century Gothic;
+}
+
+textarea{
+    height: 100px;
+}
+
+.Telefenos {
+    width: 100px;
+    height: 30px;
+    background: #fff2e3 ;
+    border: 1px solid #B3B3B0;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 12px;
+    font-family: Arial;
+}
+
+#sec-formulario {
+    display: block;
+    margin: 0 auto;
+    width: 500px;
+    color: #ff0000;
+    font-family: Century Gothic;
+}
+
+#submit {
+    width: 85px;
+    height: 35px;
+    border: 3px solid #A9A9A9;
+    margin-top: 20px;
+    cursor: pointer;
+    border-radius: 7px;
+}

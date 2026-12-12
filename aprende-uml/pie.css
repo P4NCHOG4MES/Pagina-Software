@@ -1,0 +1,14 @@
+.footer-container {
+    margin-top: auto;
+    align-self: flex-start;
+    max-width: 100%;
+    background-color: rgba(128, 128, 128, 0.8);
+    padding: 4px 10px;
+    text-align: left;
+}
+
+.copyright-box {
+    font-size: clamp(11px, 1.6vw, 13px);
+    color: #ffffff;
+    margin: 0;
+}

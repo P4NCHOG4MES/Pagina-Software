@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Source Sans Pro', sans-serif;
+}
+#contacto {
+    background-color: #f8f8f8;
+    padding: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-top: 50px;
+}
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.titulo {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.form {
+    display: grid;
+    grid-gap: 10px;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 150px;
+}
+
+input[type="submit"] {
+    background-color: #d16af6;
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+    background-color: #d16af6;
+}
+
+.contenedor-botones {
+    text-align: center;
+}
+
+.boton-inicio, .boton-enviar {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background-color: #d16af6; /* Puedes cambiar el color de fondo */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}

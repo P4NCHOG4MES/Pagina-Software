@@ -1,0 +1,132 @@
+html, body {
+    font-family: 'Times New Roman', Times, serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 100%;
+    background-image: url(../imgutil/b8.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.highlight-text {
+    color: #005192;
+}
+
+.animate-slide-right {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.encabezado {
+    text-align: center;
+    margin-top: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contenedor-asientos {
+
+    text-align: center;
+    margin-top: 28px;
+}
+
+.fila {
+    display: flex;
+    justify-content: center;
+}
+
+.asiento {
+    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    text-align: center;
+    line-height: 60px;
+    display: inline-block;
+    cursor: pointer;
+    background-color: blue;
+    color: white;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.asiento-reservado {
+    background-color: red;
+    cursor: not-allowed;
+}
+
+.asiento-seleccionado {
+    background-color: green;
+}
+
+.asiento:hover {
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    transform: scale(1.05);
+}
+
+.card {
+    text-align: center;
+    margin: 0 auto;
+    border: none;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 850px;
+    height: 550px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+.animate-slide-right {
+    animation: slide-right 1.2s ease-out;
+}
+
+.animate-fade-in {
+    animation: fade-in 1s ease-out;
+}
+
+@keyframes slide-right {
+    0% {
+        transform: translateX(200%);
+    }
+    100% {
+        transform: translateX(0);
+    }
+}
+
+.boton-hermoso {
+    background-color: #3498db;
+    color: #fff;
+    padding: 7px 10px;
+    border: none; 
+    border-radius: 5px;
+    cursor: pointer; 
+    font-size: 16px;
+    }
+
+    .boton-hermoso:hover {
+    background-color: #2980b9;
+    }
+
+    .container {
+        margin-top: 0px;
+        text-align: justify;
+        max-width: 1220px;
+        margin: 0 auto;
+        padding: 0px;
+    }

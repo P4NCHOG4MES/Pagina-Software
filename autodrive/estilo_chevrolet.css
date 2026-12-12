@@ -1,0 +1,136 @@
+body {
+    font-family: 'Trebuchet MS';
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #000000;
+    color: white;
+    padding: 2em 0;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    
+}
+/*logo de menu y menu botones de pie de pagina*/
+.logo {
+    margin-right: 30px;
+    }
+    
+    .logo img {
+        height: 70px;
+        align-items: center;
+    }
+    
+    nav ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+    }
+    
+    nav ul li {
+        margin: 0 1em;
+    }
+    
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    
+    .product-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 2em 0;
+    }
+/* aqui es para el menu como ponerlo y hacerlo*/
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 2em;
+}
+
+nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+/*aqui termina*/
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+/*Para el cuadro de imagen y color y tipo de letra*/
+.product {
+    background-color: white;
+    border: 1px solid #000000;
+    margin: 10px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    font-family: 'Trebuchet MS';
+}
+
+.product:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.product h2 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.product ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.product ul li {
+    margin: 5px 0;
+}
+
+.price {
+    font-size: 1.2em;
+    color: #ff0000;
+    margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+    .product-list {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+/*fondo de pagina color rojo los derechos*/
+.footer {
+    background-color: #d60000;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    bottom: 0;
+    font-family: 'Trebuchet MS';
+}

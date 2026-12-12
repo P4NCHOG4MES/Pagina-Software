@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>America Airlines - Elige el destino para ti y tu familia</title>
+<meta name="description" content="Compra tus boletos, descubre destinos y viaja con America Airlines.">
+<link rel="icon" href="icon/a.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="aa.css">
+<script src="aa.js" defer></script>
+<script>/*dsw-escala*/(function () { var BASE = 1920, MIN = 0.3, d = document.documentElement, tocados = [], t0; function W() { var i = window.innerWidth || d.clientWidth, s = window.screen && window.screen.width; return (s && 'ontouchstart' in window && i > s) ? s : i; } function ancho() { var b = document.body; return Math.max(d.scrollWidth, b ? b.scrollWidth : 0); } function recortado(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p), o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().width <= w + 1) return true; } return false; } function carrusel(e, cs) { if (cs.transform && cs.transform !== 'none') return true; if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && e.children.length >= 3) return true; if (cs.whiteSpace === 'nowrap' && e.children.length >= 3) return true; return false; } function fueraDeFlujo(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p); if (s.position === 'absolute' || s.position === 'fixed') return true; var o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().right <= w + 2) return true; } return false; } function anchoReal(w) { var els = document.body.getElementsByTagName('*'), m = 0, i, e, r, cs; for (i = 0; i < els.length; i++) { e = els[i]; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed' || cs.position === 'absolute') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0 || r.right > w * 6 || r.right <= m) continue; if (fueraDeFlujo(e, w)) continue; m = r.right; } return m; } function deshacer() { for (var i = tocados.length - 1; i >= 0; i--) { tocados[i][0].style.cssText = tocados[i][1]; } tocados = []; d.style.zoom = ''; } function tocar(e, css) { tocados.push([e, e.style.cssText]); e.style.cssText += ';' + css; } function grande(w) { d.style.zoom = String(+(w / BASE).toFixed(4)); var els = document.body.getElementsByTagName('*'); for (var i = 0; i < els.length; i++) { if (Math.abs(parseFloat(getComputedStyle(els[i]).width) - w) < 3) tocar(els[i], 'max-width:100%'); } } function pequena(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r, lista = []; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK' || t === 'META') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') continue; if (t === 'IMG' || t === 'VIDEO' || t === 'IFRAME' || t === 'CANVAS' || t === 'svg') { if (e.getBoundingClientRect().width > w) tocar(e, 'max-width:100%' + ((t === 'IMG' || t === 'VIDEO') ? ';height:auto' : '')); continue; } if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.scrollWidth > e.clientWidth + 2 && (((t === 'UL' || t === 'OL' || t === 'NAV' || t === 'HEADER')) || (cs.overflowX === 'visible' && !recortado(e, w)))) { tocar(e, 'flex-wrap:wrap'); for (var k = 0; k < e.children.length; k++) tocar(e.children[k], 'min-width:0'); } if (cs.position === 'fixed' && (t === 'NAV' || t === 'HEADER') && e.scrollHeight > e.clientHeight + 4 && parseFloat(cs.top) <= 0) { tocar(e, 'position:sticky;top:0;height:auto;min-height:0'); } if ((cs.display === 'flex') && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && w <= 820 && t !== 'UL' && t !== 'NAV') { var hijos = [], sum = 0, cw = e.getBoundingClientRect().width, grandes = 0, q; for (var h = 0; h < e.children.length; h++) { q = e.children[h]; if (q.tagName === 'SCRIPT' || q.tagName === 'STYLE') continue; var qr = q.getBoundingClientRect(); if (qr.width <= 0) continue; hijos.push(qr.width); sum += qr.width; if ((q.textContent || '').trim().length >= 40 || q.querySelector('img,video,canvas,iframe')) grandes++; } if (hijos.length >= 2 && hijos.length <= 4 && cw <= w + 5 && sum >= cw * 0.8 && grandes === hijos.length && Math.max.apply(null, hijos) <= cw * 0.7) { tocar(e, 'flex-direction:column;align-items:stretch'); for (h = 0; h < e.children.length; h++) tocar(e.children[h], 'width:100%;max-width:100%;box-sizing:border-box;flex:none;margin-left:0;margin-right:0'); } } if (t === 'ASIDE' && (cs.position === 'sticky' || cs.position === 'fixed') && w <= 820 && e.getBoundingClientRect().width < w * 0.6) { tocar(e, 'position:static;height:auto;width:100%;max-width:100%'); } if (cs.display === 'grid' && cs.gridTemplateAreas !== 'none' && w <= 600 && cs.gridTemplateColumns.split(' ').length === 2) { tocar(e, 'grid-template-columns:100%;grid-template-areas:none'); for (var g = 0; g < e.children.length; g++) tocar(e.children[g], 'grid-area:auto'); } else if (cs.display === 'grid' && cs.gridTemplateAreas === 'none') { var cols = cs.gridTemplateColumns.split(' ').length; if (cols >= 3 && w <= 820) tocar(e, 'grid-template-columns:repeat(auto-fit,minmax(min(100%,' + (w <= 480 ? 150 : 220) + 'px),1fr))'); else if (cols === 2 && w <= 480) tocar(e, 'grid-template-columns:100%'); } } els = document.body.getElementsByTagName('*'); for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; r = e.getBoundingClientRect(); if (r.right > w + 1 && r.width > 0) lista.push(e); } for (i = 0; i < lista.length; i++) { e = lista[i]; t = e.tagName; cs = getComputedStyle(e); if (cs.position === 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue; if (recortado(e, w) && carrusel(e, cs)) continue; if (cs.display === 'flex' && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.children.length >= 2 && t !== 'UL') tocar(e, 'flex-wrap:wrap'); if (t === 'TABLE') tocar(e, 'display:block;overflow-x:auto;max-width:100%'); else tocar(e, 'max-width:100%;box-sizing:border-box'); } textos(w); if (ancho() > w + 6) { forzar(w); forzar(w); } var a = ancho(); if (a > w + 6) { var real = anchoReal(w); if (real <= w + 6) { tocar(d, 'overflow-x:hidden'); tocar(document.body, 'overflow-x:hidden'); } else d.style.zoom = String(+Math.max(MIN, w / real).toFixed(4)); } } function textos(w) { var els = document.body.getElementsByTagName('*'), i, j, e, t, cs, r, n, tiene, fs, disp, avail, need, ratio; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'svg' || t === 'IMG' || t === 'SELECT' || t === 'TEXTAREA' || t === 'INPUT') continue; tiene = false; for (j = 0; j < e.childNodes.length; j++) { n = e.childNodes[j]; if (n.nodeType === 3 && n.nodeValue.replace(/\s+/g, '').length > 1) { tiene = true; break; } } if (!tiene) continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; disp = cs.display; var sobra = (disp === 'inline' || disp === 'contents') ? (r.right > w + 1) : (e.scrollWidth > e.clientWidth + 2 || r.right > w + 1); if (!sobra || recortado(e, w + 99999)) continue; avail = (disp === 'inline') ? (w - Math.max(r.left, 0) - 8) : Math.min(e.clientWidth || r.width, w - Math.max(r.left, 0) - 4); need = (disp === 'inline') ? r.width : Math.max(e.scrollWidth, r.width); if (avail < 40 || need <= avail) continue; ratio = avail / need; fs = parseFloat(cs.fontSize); if (ratio >= 0.55 && fs * ratio * 0.97 >= 11) tocar(e, 'font-size:' + (fs * ratio * 0.97).toFixed(1) + 'px;overflow-wrap:anywhere'); else tocar(e, 'overflow-wrap:anywhere;word-break:break-word'); } } function forzar(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.right <= w + 2) continue; var css = 'max-width:100%;box-sizing:border-box;min-width:0'; if (t === 'IMG' || t === 'VIDEO') css += ';height:auto'; if (t === 'PRE') css += ';white-space:pre-wrap'; if (cs.display === 'flex' || cs.display === 'inline-flex') css += ';flex-wrap:wrap'; tocar(e, css); } } function ajustar() { try { if (!document.body) return; deshacer(); var w = W(); if (w > BASE) grande(w); else if (w <= 1100) pequena(w); } catch (x) {} } function pronto() { clearTimeout(t0); t0 = setTimeout(ajustar, 120); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustar); else ajustar(); window.addEventListener('load', function () { ajustar(); setTimeout(ajustar, 700); }); window.addEventListener('resize', pronto); window.addEventListener('orientationchange', pronto); })();</script>
+</head>
+<body>
+<header class="hd"><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon/a.ico" alt="" onerror="this.style.display='none'">America Airlines</a>
+  <button class="burger" aria-label="Abrir men&uacute;" aria-expanded="false"><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="on">Inicio</a><a href="lugares.html">Lugares recomendados</a><a href="compra.php">Compra tus boletos</a><a href="info.html">Info</a>
+    <a class="cta" id="navUser" href="login.php">Ingresar</a>
+  </nav>
+</div></header>
+<section class="hero"><div class="wrap">
+  <span class="eyebrow">&#9992; Vuela con confianza</span>
+  <h1>Elige el destino para ti y tu familia</h1>
+  <p class="lead">Nosotros velamos por la seguridad de todos en nuestros vuelos.</p>
+  <a class="btn sun" href="#buscar">Busca tu destino</a> <a class="btn ghost" href="compra.php">Compra tus boletos</a>
+</div></section>
+
+<section class="buscar" id="buscar"><div class="wrap">
+  <form action="compra.php" method="get">
+    <div class="campo"><label for="o">Origen</label><select id="o" name="origen" data-destinos data-def="San Salvador, El Salvador"></select></div>
+    <div class="campo"><label for="d">Destino</label><select id="d" name="destino" data-destinos data-ph="Elige un destino" required></select></div>
+    <div class="campo"><label for="i">Ida</label><input id="i" type="date" name="ida"></div>
+    <div class="campo"><label for="r">Regreso</label><input id="r" type="date" name="regreso"></div>
+    <div class="campo"><label for="p">Pasajeros</label><select id="p" name="personas"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+    <button class="btn" type="submit">Buscar vuelos</button>
+  </form>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="tit aparece"><span>Los favoritos</span><h2>Pa&iacute;ses populares para viajar</h2><p>Los lugares que m&aacute;s eligen nuestros pasajeros para sus vacaciones.</p></div>
+  <div class="grid g4">
+    <a class="dest  aparece" href="compra.php?destino=Tokio,%20Japón"><img src="icon/japon.jpg" alt="Tokio, Japón" loading="lazy" onerror="this.remove()"><div class="info"><h3>Tokio, Japón</h3><small>Japón</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest  aparece" href="compra.php?destino=Moscú,%20Rusia"><img src="icon/russia.jpg" alt="Moscú, Rusia" loading="lazy" onerror="this.remove()"><div class="info"><h3>Moscú, Rusia</h3><small>Rusia</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest  aparece" href="compra.php?destino=Madrid,%20España"><img src="icon/españa.jpg" alt="Madrid, España" loading="lazy" onerror="this.remove()"><div class="info"><h3>Madrid, España</h3><small>España</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest  aparece" href="compra.php?destino=Fráncfort,%20Alemania"><img src="icon/ale123.jpg" alt="Fráncfort, Alemania" loading="lazy" onerror="this.remove()"><div class="info"><h3>Fráncfort, Alemania</h3><small>Alemania</small><span class="go">Ver vuelos &rarr;</span></div></a>
+  </div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="tit aparece"><span>Ven y disfruta</span><h2>Con&oacute;celos mejor y disfruta de tus viajes</h2><p>Paisajes que parecen de postal, a un boleto de distancia.</p></div>
+  <div class="grid g3">
+    <a class="dest alta aparece" href="compra.php?destino=Tokio,%20Japón"><img src="img/2.webp" alt="Tokio, Japón" loading="lazy" onerror="this.remove()"><div class="info"><h3>Tokio, Japón</h3><small>Compra ya</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest alta aparece" href="compra.php?destino=Seyðisfjörður,%20Islandia"><img src="img/i.jpg" alt="Seyðisfjörður, Islandia" loading="lazy" onerror="this.remove()"><div class="info"><h3>Seyðisfjörður, Islandia</h3><small>Compra ya</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest alta aparece" href="compra.php?destino=Parque%20Nacional%20Abisko,%20Suecia"><img src="img/sue.jpg" alt="Parque Nacional Abisko, Suecia" loading="lazy" onerror="this.remove()"><div class="info"><h3>Parque Nacional Abisko, Suecia</h3><small>Compra ya</small><span class="go">Ver vuelos &rarr;</span></div></a>
+  </div>
+</div></section>
+
+<section class="sec oscura"><div class="wrap split">
+  <div class="aparece">
+    <div class="tit" style="text-align:left;margin-bottom:1rem"><span>Pr&oacute;ximamente</span><h2>Nuestros pr&oacute;ximos destinos</h2><p style="margin-left:0">Para tus pr&oacute;ximas vacaciones en estos pa&iacute;ses.</p></div>
+    <ul class="lista"><li>Niza, Francia</li><li>Copenhague, Dinamarca</li><li>N&aacute;poles, Italia</li><li>Venecia, Italia</li><li>Barcelona, Espa&ntilde;a</li></ul>
+    <p style="color:#c9d7f5">Solo en America Airlines.</p>
+    <a class="btn sun" href="compra.php">Reserva tu lugar</a>
+  </div>
+  <div class="media aparece"><img src="img/venta.jpg" alt="Vista desde la ventana de un avión" loading="lazy" onerror="this.remove()"></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="promo aparece"><img src="img/promo.jpeg" alt="Promociones" loading="lazy" onerror="this.remove()"><div class="in"><span class="eyebrow">Oferta</span><h2>Nuestras promociones</h2><p>Aprovecha las ofertas de temporada y viaja a donde siempre quisiste.</p><a class="btn sun" href="compra.php">Ver ofertas</a></div></div>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="tit aparece"><span>Inspiraci&oacute;n</span><h2>Algunos de nuestros destinos</h2><p>Esto puede ser tu pr&oacute;ximo destino.</p></div>
+  <ul class="chips"><li>Italia</li><li>Espa&ntilde;a</li><li>Francia</li><li>Dinamarca</li><li>Lituania</li><li>Rusia</li><li>Alemania</li></ul>
+  <div class="grid g3">
+    <a class="dest corta aparece" href="compra.php"><img src="img/iri.jpg" alt="Europa" loading="lazy" onerror="this.remove()"><div class="info"><h3>Europa</h3><small>Descubre m&aacute;s destinos</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest corta aparece" href="compra.php?destino=Moscú,%20Rusia"><img src="icon/mip.png" alt="Moscú, Rusia" loading="lazy" onerror="this.remove()"><div class="info"><h3>Moscú, Rusia</h3><small>Rusia</small><span class="go">Ver vuelos &rarr;</span></div></a>
+    <a class="dest corta aparece" href="compra.php?destino=Vilna,%20Lituania"><img src="icon/litu.gif" alt="Vilna, Lituania" loading="lazy" onerror="this.remove()"><div class="info"><h3>Vilna, Lituania</h3><small>Lituania</small><span class="go">Ver vuelos &rarr;</span></div></a>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="tit aparece"><span>Por qu&eacute; volar con nosotros</span><h2>Tu viaje, en las mejores manos</h2></div>
+  <div class="grid g3">
+    <div class="feat aparece"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Seguridad primero</h3><p>Velamos por la seguridad de todos en nuestros vuelos, en cada trayecto.</p></div>
+    <div class="feat aparece"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="8" width="14" height="12" rx="2"/><path d="M9 8V6a3 3 0 016 0v2"/></svg></div><h3>Para toda la familia</h3><p>Elige el destino para ti y tu familia, con clases y tarifas para cada necesidad.</p></div>
+    <div class="feat aparece"><div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 5.6a5 5 0 00-7.1 0L12 7.3l-1.7-1.7a5 5 0 00-7.1 7.1L12 21l8.8-8.3a5 5 0 000-7.1z"/></svg></div><h3>Atenci&oacute;n cercana</h3><p>Compra tus boletos en pocos pasos y recibe tu confirmaci&oacute;n al instante.</p></div>
+  </div>
+  <div class="band aparece" style="margin-top:2.6rem"><div><h2>&iquest;Listo para despegar?</h2><p>Compra tus boletos ahora y empieza a planear tu pr&oacute;ximo viaje.</p></div><a class="btn sun" href="compra.php">Comprar boletos</a></div>
+</div></section>
+<footer class="ft"><div class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="index.html" style="padding:0;color:#fff"><img src="icon/a.ico" alt="" onerror="this.style.display='none'">America Airlines</a><p>Elige el destino para ti y tu familia. Nosotros velamos por la seguridad de todos en nuestros vuelos.</p></div>
+    <div><h4>Explora</h4><a href="index.html">Inicio</a><a href="lugares.html">Lugares recomendados</a><a href="compra.php">Compra tus boletos</a><a href="info.html">Informaci&oacute;n</a></div>
+    <div><h4>Tu cuenta</h4><a href="login.php">Ingresar</a><a href="login.php?registro=1">Crear cuenta</a></div>
+  </div>
+  <div class="copy">Con fines educativos &middot; Copyright &copy; 2023 WilliamBs &amp; Andreina &middot; Restaurado y actualizado en <span id="anio">2026</span></div>
+</div></footer>
+</body></html>

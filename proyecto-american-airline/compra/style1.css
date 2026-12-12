@@ -1,0 +1,197 @@
+
+
+header nav ul {
+    list-style: none;
+    display: flex;
+
+}
+
+header nav ul li {
+    padding: 3px 15px;
+    position: relative;
+    right: 100px;
+    bottom: 430px;
+}
+header .logo{
+    position: relative;
+    right: 300px;
+    color: #e4e4e4;
+    bottom: 350px;
+}
+header .logo img{
+    position: relative;
+    height: 30%;
+    width: 30%;
+    left: 120px;
+    bottom: 30px;
+
+}
+header nav ul li:nth-child(1) {
+    background: #0618e0;
+    border-radius: 20px;
+    padding: 15px 20px;
+
+}
+
+header nav ul li:nth-child(1) a {
+    color: #fff;
+
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #1b1bd6;
+    font-size: 13px;
+    font-weight: 500;
+    transition: .3s linear;
+}
+
+header nav ul li a:hover {
+    color: rgb(41, 219, 219);
+}
+
+
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 100vh;
+    background: url(fondo33.jpg)no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e4e4e4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+}
+
+form {
+
+    background-color: #ffffff;
+    padding: 30px;
+    width: 420px;
+    text-align: center;
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.2);
+    background: transparent;
+    backdrop-filter: blur(20px);
+    right: 10px;
+}
+
+form h2 {
+    font-size: 25px;
+    color: black;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
+
+.input-container {
+    position: relative;
+
+}
+
+.input-container>i {
+    padding: 14px;
+    border-radius: 50%;
+    background: linear-gradient(90deg,
+            rgba(153, 26, 123, 1) 0%,
+            rgba(117, 30, 156, 1) 50%);
+    color: #FCFEF7;
+    position: absolute;
+    font-size: 20px;
+    top: 0px;
+    left: 10px;
+
+}
+.ida .input-container i {
+    position: absolute;
+    top: 20px;
+}
+.ida2 .input-container i {
+    position: absolute;
+    top: 20px;
+}
+
+
+.input-container>input {
+    padding: 17px 15px 17px 65px;
+    width: 100%;
+    margin-bottom: 25px;
+    border-radius: 35px;
+    background-color: transparent;
+    border: 2px solid #000000;
+    font-size: 16px;
+    outline: none;
+    color: black;
+
+}
+
+::placeholder {
+    color: #000000;
+    font-size: 16px;
+
+}
+
+form a {
+    display: block;
+    color: #a0a0a0;
+    font-size: 15px;
+    text-decoration: none;
+    margin-bottom: 25px;
+
+}
+
+.btn {
+    background: linear-gradient(90deg,
+            rgba(153, 26, 123, 1) 0%,
+            rgba(117, 30, 156, 1) 50%);
+    padding: 15px 80px;
+    border: 0;
+    box-shadow: 0 0 20px rgb(0, 0, 0, 0.2);
+    border-radius: 25px;
+    color: #f5f5f5;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.success {
+    position: absolute;
+    top: 50px;
+    color: #ededed;
+    font-size: 18px;
+}
+
+.error {
+    position: absolute;
+    top: 50px;
+    color: red;
+    font-size: 18px;
+
+}
+
+@media(max-width:991px) {
+    body {
+        padding: 30px;
+
+    }
+
+    form {
+        width: 340px;
+    }
+}

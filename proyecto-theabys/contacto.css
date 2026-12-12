@@ -1,0 +1,180 @@
+*{
+    padding: 0%;
+    margin: 0;
+    box-sizing: border-box;
+    font-family:'Raleway', sans-serif;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+  }
+ 
+  body{
+    background: var(--bg-color);
+    color: var(--text-color);
+    background-color: #f3bbde;
+  }
+
+  header{
+    position: relative;
+    width: 100%;
+    top: 0;
+    right: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: transparent;
+  }
+  .logo{
+    font-size: 30px;
+  }
+  .navbar{
+    display: flex;
+  }
+  .navbar a{
+  color: var(--text-color);
+  font-size: 1.2rem;
+  font-weight: 600;
+  padding: 5px 10px;
+  margin: 2px 25px;
+  border-bottom: 2px solid transparent;
+  transition: all .40s ease;
+  color: #0e0d0d;
+}
+:root{
+    --verde:#eb4040;
+    --blanco:#fff;
+    --rojo:#881014;
+    --oscuro:#000;
+    --titulos:'Arima Madurai',cursive;
+    --parrafos:'Mulish', sans-serif;
+}
+
+@media(min-width: 768px) {
+    .formulario-contacto{
+        display: flex;
+    }
+}
+.informacion-contacto{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.informacion-contacto, .formulario{
+    flex: 0 0 calc(50% - 1rem);
+}
+.informacion-contacto{
+    background-color: #f3bbde;
+    padding: 2rem;
+    height: 40rem;
+    position: relative;
+    bottom: 6rem;
+    left: 20px;
+}
+
+
+.informacion-contacto h3, .informacion-contacto p, .redes-sociales i{
+    color: rgb(17, 17, 17);
+}
+.informacion-contacto h3{
+    font-size: 4rem;
+    font-family: var(--titulos);
+}
+
+
+.informacion-contacto p{
+    font-size: 2.2rem;
+ 
+}
+.informacion-contacto i{
+    margin-right: 1rem;
+}
+
+.formulario{
+    padding: 6rem;
+   
+}
+
+
+.input-formulari {
+    display: block;
+    font-size: 1rem;
+    font-family: var(--parrafos);
+    margin-bottom: 1rem;
+
+
+}
+
+
+.input-formulari input, .input-formulari {
+    width: 100%;
+
+}
+.input-formulari input, .input-formulari {
+    padding: 1rem 1.6rem;
+    border-radius: 5px;
+    outline: none;
+    font-family: var(--parrafos);
+}
+.input-formulari {
+    height: 20rem;
+    resize:none;
+}
+.pie-pagina{
+    margin-top: 2rem;
+    background-color: rgb(20,20,20);
+    padding: 1rem;
+}
+@media(min-width:768px){
+    .contenedor-piepagina{
+        display: flex;
+        justify-content: space-between;
+    }
+
+
+}
+.info{
+    flex: 0 0 calc(20% - 0.5rem);
+    margin-bottom: 0.5rem;
+}
+.info h3, .info p{
+    color: white;
+    text-align: center;
+}
+.info h3{
+    font-size: 1rem;
+}
+.info p{
+    font-size: 1rem;
+}
+
+
+.redes-pie{
+    text-align: center;
+}
+.info input[type="email"]{
+    font-family: var(--parrafos);
+    display: inline-block;
+    margin-bottom: 2rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+    outline: none;
+    width: 100%;
+}
+
+
+.info input[type="submit"]{
+    padding: .1rem 2rem;
+    font-size: 1rem;
+    border-radius: 0;
+}
+.footer{
+    text-align: center;
+    background-color: black;
+    color: rgb(255, 255, 255);
+    padding: 1rem;
+    font-size: 1rem;
+}

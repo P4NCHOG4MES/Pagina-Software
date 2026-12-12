@@ -1,0 +1,89 @@
+  body {
+    font-family: 'Montserrat', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url("https://d100mj7v0l85u5.cloudfront.net/s3fs-public/styles/webp/public/2023-06/crecimiento-y-avances-de-la-industria-medica-en-2023-la-salud-digital-como-protagonista.jpg.webp?itok=WGxmZrGe");
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  }
+  header {
+    background-color: black;
+    opacity: 0.8;
+    color: #fff;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  header img{
+    max-height: 60px;
+    border-radius: 50%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    }
+  
+    nav {
+      background-color: black;
+      color: #fff;
+    }
+    
+    nav ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+    
+    nav li {
+      margin-right: 20px;
+    }
+    
+    nav a {
+      display: block;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px;
+    }
+
+.translucido {
+    background-color: rgba(255, 255, 255, 0.8); 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 1000px; 
+    margin: auto; 
+    color: black;
+    text-align: justify;
+    font-size: 18px;
+}
+nav a:hover,
+nav a.active {
+  background-color: rgba(0, 128, 255, 0.5);
+}
+li.destacado{
+    background-color: blue;
+    border-radius: 20px;
+  }
+
+.letras1{
+  text-align: right;
+}
+
+footer {
+    background-color: black;
+    opacity: 0.8;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    font-size: 14px;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+  }

@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@1,300&display=swap');
+
+body {
+  font-family: 'Work Sans', sans-serif;
+
+}
+
+header {
+  width: 80%;
+  height: 95vh;
+  margin: auto;
+}
+
+header nav {
+  width: 95%;
+  height: 7%;
+position: relative;
+left: 200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header nav h4{
+  color: #f7f7f7;
+}
+
+header nav img {
+  width: 100px;
+  height: 50px;
+  margin-left: -250px;
+
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+
+}
+
+header nav ul li {
+  padding: 3px 15px;
+}
+
+header nav ul li:nth-child(1) {
+  background: #0618e0;
+  border-radius: 20px;
+  padding: 5px 20px;
+
+}
+
+header nav ul li:nth-child(1) a {
+  color: #fff;
+
+}
+
+header nav ul li:nth-child(2) {
+  background: #0318fa;
+  border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(2) a {
+  color: #fff;
+
+}
+
+header nav ul li:nth-child(3) {
+  background: #f7f7f7;
+  border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(4) {
+  background: #f7f7f7;
+  border-radius: 20px;
+
+}
+
+
+
+header nav ul li:nth-child(5) {
+  background: #ff0000;
+  border-radius: 20px;
+
+}
+
+header nav ul li:nth-child(5) a {
+  color: #fff;
+  border-radius: 20px;
+}
+
+
+header nav ul li a {
+  text-decoration: none;
+  color: #1b1bd6;
+  font-size: 13px;
+  font-weight: 500;
+  transition: .3s linear;
+}
+
+header nav ul li a:hover {
+  color: rgb(41, 219, 219);
+}
+
+header nav .bi-three-dots {
+  display: none;
+}
+
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100vh;
+  background: url(img/fon1.jpg)no-repeat ;
+  background-size: cover;
+  background-position: center;
+
+}
+.login{
+  position: relative;
+
+  right: 550px;
+  color: #050303;
+  background: transparent;
+  width: 400px;
+  height: 440px;
+  border: 2px solid rgb(255, 255, 255, .5);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 30px rgb(0, 0, 0 , .5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: height .2s ease;
+  overflow: hidden;
+
+
+}
+.login.active {
+  height: 520px;
+}
+
+.login .ingre {
+position: relative;
+  width: 100%;
+  padding: 40px;
+  bottom: 60px;
+}
+.login .ingre {
+  transition: transform .18s ease;
+  transform: translateX(0);
+}
+.login.active .ingre {
+  transition: none;
+  transform: translateX(-400px);
+}
+
+.login .registre {
+
+  position: absolute;
+  transition: none;
+  transform: translateX(400px);
+}
+.login .registre h2 {
+
+color: #f7f7f7;
+}
+
+.login.active .registre {
+  transition: transform .18s ease;
+  transform: translateX(0);
+}
+.login .icon-cerrado {
+  position:absolute;
+  top: 0;
+  right: 0;
+  width: 45px;
+  height: 45px;
+  background: #050303;
+  font-size: 2em;
+  display: flex;
+  color: white;
+  justify-content: center;
+  align-items: center;
+  border-top-left-radius: 20px;
+  cursor: pointer;
+  z-index: 1;
+  
+}
+.ingre h2{
+  font-size: 2em;
+  color: #fafafa;
+  text-align: center;
+  
+}
+.boton{
+  position: relative;
+  width: 100%;
+  height: 50px;
+  top: 40px;
+  border-bottom: 2px solid black;
+  margin: 30px 0;
+
+}
+.textose{
+  top: 50px;
+}
+.login .recuerdame label {
+  position: relative;
+  top: 20px;
+}
+.login .recuerdame .textose a {
+  position: relative;
+  top: 20px;
+}
+.boton button{
+  position: relative;
+top: 25px;
+}
+.boton .ingresar-registrar {
+position: relative;
+top: 14px;
+}
+
+.boton label {
+  position: absolute;
+  top: 100%;
+  left: 5px;
+  transform: translateY(-30px);
+  font-size: 1rem;
+  color: #050303;
+  font-weight: 100;
+  pointer-events: none;
+
+
+}
+.boton input:focus~label,
+.boton input:valid~label {
+top: 20px;
+}
+.boton input{
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 1em;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 35px 0 5px;
+ 
+}
+.boton .icon{
+  position: absolute;
+  right: 8px;
+  font-size: 1.2rem;
+  color: #050303;
+  line-height: 57px;
+}
+.recuerdame {
+  font-size: .9em;
+  color: #ffffff;
+  font-weight: 500;
+  margin: -15px 0 15px;
+  top: 10px;
+  justify-content: space-between;
+
+}
+.recuerdame a {
+  color: #ffffff;
+  position: relative;
+  top: 130px;
+  left: 100px;
+  bottom: 100px;
+}
+.btn {
+  width: 100%;
+  height: 45px;
+  background: #0f0909;
+  border: none;
+  outline: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: .3s linear;
+  font-size: 1em;
+  color: #f7f7f7;
+  font-weight: 500;
+}
+.btn:hover {
+
+  color: rgb(114, 84, 84);
+}
+.ingresar-registrar{
+  font-size: .9em;
+  color: #f7f7f7;
+  font-weight: 500;
+  margin: 25px 0 10px;
+}
+.ingresar-registrar p a{
+  color: #f7f7f7;
+  text-decoration: none;
+  font-weight: 600;
+  
+}
+.ingresar-registrar a{
+left: 10px;
+position: relative;
+  
+}
+.ingresar-registrar p a:hover{
+  text-decoration: underline;
+}
+

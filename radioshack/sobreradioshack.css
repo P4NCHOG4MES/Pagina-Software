@@ -1,0 +1,13 @@
+.social-icons {
+    display:contents;
+    justify-content:dow;
+    margin-top: 20px;
+}
+.social-icons a {
+    margin: 0 10px;
+    text-decoration: none;
+}
+.social-icons img {
+    width: 32px; /* Ajusta el tamaño según sea necesario */
+    height: 32px;
+}

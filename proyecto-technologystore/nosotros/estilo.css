@@ -1,0 +1,185 @@
+:root{
+    --color-primero:#a166ff;
+    --color-segundo:#3f47ff;
+    --color-tercero:#00e2ff;
+}
+
+.container1
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.container1 .box
+{
+
+    position: relative;
+    width: 350px;
+    padding: 40px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+    border-radius: 4px;
+    margin: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+}
+.container1 .box .icon
+{
+    position: relative;
+    width: 80px;
+    height: 80px;
+    color: #fff;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: 700;
+    transition: 1s;
+
+}
+.container1 .box:nth-child(1) .icon
+{
+    box-shadow: 0 0 0 0 var(--color-primero);
+    background: var(--color-primero);
+}
+.container1 .box:nth-child(1):hover .icon
+{
+    box-shadow: 0 0 0 400px var(--color-primero);
+}
+ 
+.container2
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.container2 .box
+{
+
+    position: relative;
+    width: 350px;
+    padding: 40px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+    border-radius: 4px;
+    margin: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+}
+.container2 .box .icon
+{
+    position: relative;
+    width: 80px;
+    height: 80px;
+    color: #fff;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: 700;
+    transition: 1s;
+
+}
+.container2 .box:nth-child(1) .icon
+{
+    box-shadow: 0 0 0 0 var(--color-segundo);
+    background: var(--color-segundo);
+}
+.container2 .box:nth-child(1):hover .icon
+{
+    box-shadow: 0 0 0 400px var(--color-segundo);
+}
+.container3
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.container3 .box
+{
+
+    position: relative;
+    width: 350px;
+    padding: 40px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .1);
+    border-radius: 4px;
+    margin: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+}
+.container3 .box .icon
+{
+    position: relative;
+    width: 80px;
+    height: 80px;
+    color: #fff;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: 700;
+    transition: 1s;
+
+}
+.container3 .box:nth-child(1) .icon
+{
+    box-shadow: 0 0 0 0 var(--color-tercero);
+    background: var(--color-tercero);
+}
+.container3 .box:nth-child(1):hover .icon
+{
+    box-shadow: 0 0 0 400px var(--color-tercero);
+}
+.container1 .box .content
+{
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+}
+.container1 .box:hover .content
+{
+    color: #fff;
+}
+.container2 .box .content
+{
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+}
+.container2 .box:hover .content
+{
+    color: #fff;
+}
+.container3 .box .content
+{
+    position: relative;
+    z-index: 1;
+    transition: 0.5s;
+}
+.container3 .box:hover .content
+{
+    color: #fff;
+}
+.container1 .box::before
+{
+    content: '';
+    width: 50%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(255, 255, 255, .2);
+}

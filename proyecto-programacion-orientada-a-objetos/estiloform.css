@@ -1,0 +1,107 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+    justify-content: center;
+  }
+  
+  header {
+    background-color: #000000;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  
+  nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 5px; 
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    transition: all 0.6s ease;
+    position: relative;
+  }
+  
+  nav a:hover {
+    color: #00aaff;
+    transform: scale(1.05);
+  }
+  
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form {
+  width: 500px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  padding: 20px;
+}
+
+.form-toggle {
+  display: flex;
+  justify-content: space-around; /* Alinea los botones en el formulario */
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 10px 10px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  outline: none;
+  position: relative;
+  flex: 1;
+  transition: color 0.3s;
+}
+
+input {
+  display: block;
+  width: calc(90% - 20px);
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+h2 {
+  margin: 0 0 20px;
+  text-align: center;
+}
+
+.submit-btn {
+  width: calc(90% - 20px);
+  padding: 10px;
+  cursor: pointer;
+  display: block;
+  background: #3498db;
+  color: #fff;
+  border: 0;
+  border-radius: 20px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  transition: 0.5s;
+  transform: translateX(100%);
+}

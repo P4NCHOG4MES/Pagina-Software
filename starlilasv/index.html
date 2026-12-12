@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Starlila</title>
+    <link rel="icon" href="img/nuevo logo.jpg" type="image/x-icon">
+    <!-- box icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+    <!-- styles -->
+    <link rel="stylesheet" href="style.css">
+    
+   
+
+<script>/*dsw-escala*/(function () { var BASE = 1920, MIN = 0.3, d = document.documentElement, tocados = [], t0; function W() { var i = window.innerWidth || d.clientWidth, s = window.screen && window.screen.width; return (s && 'ontouchstart' in window && i > s) ? s : i; } function ancho() { var b = document.body; return Math.max(d.scrollWidth, b ? b.scrollWidth : 0); } function recortado(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p), o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().width <= w + 1) return true; } return false; } function carrusel(e, cs) { if (cs.transform && cs.transform !== 'none') return true; if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && e.children.length >= 3) return true; if (cs.whiteSpace === 'nowrap' && e.children.length >= 3) return true; return false; } function fueraDeFlujo(e, w) { for (var p = e.parentElement; p && p !== document.body && p !== d; p = p.parentElement) { var s = getComputedStyle(p); if (s.position === 'absolute' || s.position === 'fixed') return true; var o = s.overflowX; if ((o === 'hidden' || o === 'auto' || o === 'scroll' || o === 'clip') && p.getBoundingClientRect().right <= w + 2) return true; } return false; } function anchoReal(w) { var els = document.body.getElementsByTagName('*'), m = 0, i, e, r, cs; for (i = 0; i < els.length; i++) { e = els[i]; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed' || cs.position === 'absolute') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0 || r.right > w * 6 || r.right <= m) continue; if (fueraDeFlujo(e, w)) continue; m = r.right; } return m; } function deshacer() { for (var i = tocados.length - 1; i >= 0; i--) { tocados[i][0].style.cssText = tocados[i][1]; } tocados = []; d.style.zoom = ''; } function tocar(e, css) { tocados.push([e, e.style.cssText]); e.style.cssText += ';' + css; } function grande(w) { d.style.zoom = String(+(w / BASE).toFixed(4)); var els = document.body.getElementsByTagName('*'); for (var i = 0; i < els.length; i++) { if (Math.abs(parseFloat(getComputedStyle(els[i]).width) - w) < 3) tocar(els[i], 'max-width:100%'); } } function pequena(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r, lista = []; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK' || t === 'META') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') continue; if (t === 'IMG' || t === 'VIDEO' || t === 'IFRAME' || t === 'CANVAS' || t === 'svg') { if (e.getBoundingClientRect().width > w) tocar(e, 'max-width:100%' + ((t === 'IMG' || t === 'VIDEO') ? ';height:auto' : '')); continue; } if ((cs.display === 'flex' || cs.display === 'inline-flex') && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.scrollWidth > e.clientWidth + 2 && (((t === 'UL' || t === 'OL' || t === 'NAV' || t === 'HEADER')) || (cs.overflowX === 'visible' && !recortado(e, w)))) { tocar(e, 'flex-wrap:wrap'); for (var k = 0; k < e.children.length; k++) tocar(e.children[k], 'min-width:0'); } if (cs.position === 'fixed' && (t === 'NAV' || t === 'HEADER') && e.scrollHeight > e.clientHeight + 4 && parseFloat(cs.top) <= 0) { tocar(e, 'position:sticky;top:0;height:auto;min-height:0'); } if ((cs.display === 'flex') && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && w <= 820 && t !== 'UL' && t !== 'NAV') { var hijos = [], sum = 0, cw = e.getBoundingClientRect().width, grandes = 0, q; for (var h = 0; h < e.children.length; h++) { q = e.children[h]; if (q.tagName === 'SCRIPT' || q.tagName === 'STYLE') continue; var qr = q.getBoundingClientRect(); if (qr.width <= 0) continue; hijos.push(qr.width); sum += qr.width; if ((q.textContent || '').trim().length >= 40 || q.querySelector('img,video,canvas,iframe')) grandes++; } if (hijos.length >= 2 && hijos.length <= 4 && cw <= w + 5 && sum >= cw * 0.8 && grandes === hijos.length && Math.max.apply(null, hijos) <= cw * 0.7) { tocar(e, 'flex-direction:column;align-items:stretch'); for (h = 0; h < e.children.length; h++) tocar(e.children[h], 'width:100%;max-width:100%;box-sizing:border-box;flex:none;margin-left:0;margin-right:0'); } } if (t === 'ASIDE' && (cs.position === 'sticky' || cs.position === 'fixed') && w <= 820 && e.getBoundingClientRect().width < w * 0.6) { tocar(e, 'position:static;height:auto;width:100%;max-width:100%'); } if (cs.display === 'grid' && cs.gridTemplateAreas !== 'none' && w <= 600 && cs.gridTemplateColumns.split(' ').length === 2) { tocar(e, 'grid-template-columns:100%;grid-template-areas:none'); for (var g = 0; g < e.children.length; g++) tocar(e.children[g], 'grid-area:auto'); } else if (cs.display === 'grid' && cs.gridTemplateAreas === 'none') { var cols = cs.gridTemplateColumns.split(' ').length; if (cols >= 3 && w <= 820) tocar(e, 'grid-template-columns:repeat(auto-fit,minmax(min(100%,' + (w <= 480 ? 150 : 220) + 'px),1fr))'); else if (cols === 2 && w <= 480) tocar(e, 'grid-template-columns:100%'); } } els = document.body.getElementsByTagName('*'); for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; r = e.getBoundingClientRect(); if (r.right > w + 1 && r.width > 0) lista.push(e); } for (i = 0; i < lista.length; i++) { e = lista[i]; t = e.tagName; cs = getComputedStyle(e); if (cs.position === 'fixed' || cs.display === 'none' || cs.visibility === 'hidden') continue; if (recortado(e, w) && carrusel(e, cs)) continue; if (cs.display === 'flex' && cs.flexWrap === 'nowrap' && (cs.flexDirection === 'row' || cs.flexDirection === 'row-reverse') && e.children.length >= 2 && t !== 'UL') tocar(e, 'flex-wrap:wrap'); if (t === 'TABLE') tocar(e, 'display:block;overflow-x:auto;max-width:100%'); else tocar(e, 'max-width:100%;box-sizing:border-box'); } textos(w); if (ancho() > w + 6) { forzar(w); forzar(w); } var a = ancho(); if (a > w + 6) { var real = anchoReal(w); if (real <= w + 6) { tocar(d, 'overflow-x:hidden'); tocar(document.body, 'overflow-x:hidden'); } else d.style.zoom = String(+Math.max(MIN, w / real).toFixed(4)); } } function textos(w) { var els = document.body.getElementsByTagName('*'), i, j, e, t, cs, r, n, tiene, fs, disp, avail, need, ratio; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'svg' || t === 'IMG' || t === 'SELECT' || t === 'TEXTAREA' || t === 'INPUT') continue; tiene = false; for (j = 0; j < e.childNodes.length; j++) { n = e.childNodes[j]; if (n.nodeType === 3 && n.nodeValue.replace(/\s+/g, '').length > 1) { tiene = true; break; } } if (!tiene) continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.height <= 0) continue; disp = cs.display; var sobra = (disp === 'inline' || disp === 'contents') ? (r.right > w + 1) : (e.scrollWidth > e.clientWidth + 2 || r.right > w + 1); if (!sobra || recortado(e, w + 99999)) continue; avail = (disp === 'inline') ? (w - Math.max(r.left, 0) - 8) : Math.min(e.clientWidth || r.width, w - Math.max(r.left, 0) - 4); need = (disp === 'inline') ? r.width : Math.max(e.scrollWidth, r.width); if (avail < 40 || need <= avail) continue; ratio = avail / need; fs = parseFloat(cs.fontSize); if (ratio >= 0.55 && fs * ratio * 0.97 >= 11) tocar(e, 'font-size:' + (fs * ratio * 0.97).toFixed(1) + 'px;overflow-wrap:anywhere'); else tocar(e, 'overflow-wrap:anywhere;word-break:break-word'); } } function forzar(w) { var els = document.body.getElementsByTagName('*'), i, e, t, cs, r; for (i = 0; i < els.length; i++) { e = els[i]; t = e.tagName; if (t === 'SCRIPT' || t === 'STYLE' || t === 'BR' || t === 'LINK') continue; cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden' || cs.position === 'fixed') continue; r = e.getBoundingClientRect(); if (r.width <= 0 || r.right <= w + 2) continue; var css = 'max-width:100%;box-sizing:border-box;min-width:0'; if (t === 'IMG' || t === 'VIDEO') css += ';height:auto'; if (t === 'PRE') css += ';white-space:pre-wrap'; if (cs.display === 'flex' || cs.display === 'inline-flex') css += ';flex-wrap:wrap'; tocar(e, css); } } function ajustar() { try { if (!document.body) return; deshacer(); var w = W(); if (w > BASE) grande(w); else if (w <= 1100) pequena(w); } catch (x) {} } function pronto() { clearTimeout(t0); t0 = setTimeout(ajustar, 120); } if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ajustar); else ajustar(); window.addEventListener('load', function () { ajustar(); setTimeout(ajustar, 700); }); window.addEventListener('resize', pronto); window.addEventListener('orientationchange', pronto); })();</script></head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <!-- NAVEGACION -->
+        <div class="nav container">
+            <a href="#" class="logo"><span>S</span>tarlila</a>
+            <a href="#" class="logopng"><img src="img/nuevo logo.jpg" alt=""></a>
+            
+            <!-- CART ICONS -->
+            <i class="bx bx-shopping-bag" id="cart-icon"></i>
+
+            <!-- CART -->
+            <div class="cart" id="cart">
+                <h2 class="cart-title ">Tu carrito</h2>
+
+            
+
+                <!-- CONTENT -->
+                <div class="cart-content">
+
+
+                </div>
+
+                <!-- TOTAL -->
+                <div class="total">
+                    <div class="total-title">Total</div>
+                    <div class="total-price">$0</div>
+                </div>
+
+                <!-- BUY BOTTON -->
+                <button  href="registro.html" type="button" class="btn-buy">Comprar Ahora!</button>
+
+                <!-- CART CLOSE -->
+                <i class="bx bx-x" id="cart-close"></i>
+            </div>
+        </div>
+    </header>
+    
+    <!-- SHOP SECTION -->
+    <section class="shop container">
+        <ul>
+            
+            <li><a href="acerca.html">NOSOTROS</a></li>
+            <li><a href="contacto.html">CONTACTO</a></li>
+            <li><a href="registro.html">PEDIDO</a></li>
+          </ul>
+
+        <h2 class="section-title">Nuestros Productos</h1>
+     
+
+        <!-- CONTENT -->
+        <div class="shop-content">
+
+            <!-- BOX 1 -->
+                <div class="product-box" class="flores">
+                    <img src="img/flores.jpeg" alt="" class="product-img">
+                    <a href="flores.html" class="product-link">
+                        <span class="product-title">FLORES</span>
+                    </a><br>    
+                    <span class="product-price">$2.99</span>
+                    <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                </div>
+
+
+                <!-- BOX 2 -->
+                <div class="product-box">
+                    <img src="img/rosas_rojas.jpeg" alt="" class="product-img">
+                    <a href="rosasrojas.html" class="product-link">
+                        <span class="product-title">ROSA ROJAS</span>
+                    </a><br>
+                    <span class="product-price">$6</span>
+                    <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                </div>
+
+                    <!-- BOX 3 -->
+                    <div class="product-box">
+                        <img src="img/arbolito.jpeg" alt="" class="product-img">
+                        <a href="arbolito.html" class="product-link">
+                            <span class="product-title">ARBOLITO NAVIDEÑO</span>
+                        </a><br>
+                        <span class="product-price">$1.99</span>
+                        <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                    </div>
+
+                        <!-- BOX 4 -->
+                        <div class="product-box">
+                            <img src="img/margarita.jpeg" alt="" class="product-img">
+                            <a href="margarita.html" class="product-link">
+                                <span class="product-title">FLORES MARGARITAS</span>
+                            </a><br>
+                            <span class="product-price">$6</span>
+                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                        </div>
+                        
+                            <!-- BOX 5 -->
+                            <div class="product-box">
+                                <img src="img/girasoles.jpeg" alt="" class="product-img">
+                                <a href="girasol.html" class="product-link">
+                                    <span class="product-title">GIRASOLES</span>
+                                </a><br>
+                                <span class="product-price">$2.99</span>
+                                <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                            </div>
+
+                                <!-- BOX 6 -->
+                                <div class="product-box">
+                                    <img src="img/diadema.jpeg" alt="" class="product-img">
+                                    <a href="diadema.html" class="product-link">
+                                        <span class="product-title">DIADEMA CUTE</span>
+                                    </a><br>
+                                    <span class="product-price">$1.49</span>
+                                    <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                </div>
+
+                                    <!-- BOX 7 -->
+                                    <div class="product-box">
+                                        <img src="img/pastel.jpeg" alt="" class="product-img">
+                                        <a href="pastelpipa.html" class="product-link">
+                                            <span class="product-title">PASTELITO CUTE</span>
+                                        </a> <br>
+                                        <span class="product-price">$8.90</span>
+                                        <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                    </div>
+
+                                        <!-- BOX 8 -->
+                                        <div class="product-box">
+                                            <img src="img/erizo.jpeg" alt="" class="product-img">
+                                            <a href="erizo.html" class="product-link">
+                                                <span class="product-title">ANIMALITO ERIZO</span>
+                                            </a><br>
+                                            <span class="product-price">$5</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+
+                                        <!-- BOX 9 -->
+                                        <div class="product-box">
+                                            <img src="img/captus.jpeg" alt="" class="product-img">
+                                            <a href="captus.html" class="product-link">
+                                                <span class="product-title">CAPTUS CUTE</span>
+                                            </a><br>
+                                            <span class="product-price">$5</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+
+                                        <!-- BOX 10 -->
+                                        <div class="product-box">
+                                            <img src="img/hellokity.jpeg" alt="" class="product-img">
+                                            <a href="hellokitty.html" class="product-link">
+                                                <span class="product-title">HELLO KITTY</span>
+                                            </a><br>
+                                            <span class="product-price">$8.99</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 11 -->
+                                        <div class="product-box">
+                                            <img src="img/collar rosa.jpeg" alt="" class="product-img">
+                                            <a href="collarrosa.html" class="product-link">
+                                                <span class="product-title">COLLAR ROSA</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 12 -->
+                                        <div class="product-box">
+                                            <img src="img/collar blue.jpeg" alt="" class="product-img">
+                                            <a href="collarblue.html" class="product-link">
+                                                <span class="product-title">COLLARCITO BABY BLUE</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 13 -->
+                                        <div class="product-box">
+                                            <img src="img/colar_blanco.jpeg" alt="" class="product-img">
+                                            <a href="collarblanco.html" class="product-link">
+                                                <span class="product-title">COLLAR BLANCO</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                         <!-- BOX 14 -->
+                                          
+                                         <div class="product-box">
+                                            <img src="img/collar_arcoiris.jpeg" alt="" class="product-img">
+                                            <a href="collarArco.html" class="product-link">
+                                                <span class="product-title">COLLAR ARCOIRIS</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 15 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/collar_azul.jpeg" alt="" class="product-img">
+                                            <a href="collarazul.html" class="product-link">
+                                                <span class="product-title">COLLAR AZUL</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                         <!-- BOX 16 -->
+                                          
+                                         <div class="product-box">
+                                            <img src="img/collar verde.jpeg" alt="" class="product-img">
+                                            <a href="collarverde.html" class="product-link">
+                                                <span class="product-title">COLLAR VERDE</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 17 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/anill_carita.jpeg" alt="" class="product-img">
+                                            <a href="anillocaria.html" class="product-link">
+                                                <span class="product-title">ANILLO CARITA</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 18 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/anillo_amarillo.jpeg" alt="" class="product-img">
+                                            <a href="anilloamarillo.html" class="product-link">
+                                                <span class="product-title">ANILLO AMARILLO</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 19 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/anillo_arcoiris.jpeg" alt="" class="product-img">
+                                            <a href="anillo_arcoiris/index.html" class="product-link">
+                                                <span class="product-title">ANILLO ARCOIRIS</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 20 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/anillo_corazon.jpeg" alt="" class="product-img">
+                                            <a href="anillocorazon.html" class="product-link">
+                                                <span class="product-title">ANILLO CORAZON</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+                                        <!-- BOX 21 -->
+                                          
+                                        <div class="product-box">
+                                            <img src="img/anillo_tangled.jpeg" alt="" class="product-img">
+                                            <a href="anillotangled.html" class="product-link">
+                                                <span class="product-title">ANILLO TANGLED</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+
+                                        <div class="product-box">
+                                            <img src="img/anillo_florblanco.jpeg" alt="" class="product-img">
+                                            <a href="anilloflorblanca.html" class="product-link">
+                                                <span class="product-title">Anillo Flor Blanca</span>
+                                            </a><br>
+                                            <span class="product-price">$4.90</span>
+                                            <i class="bx bx-shopping-bag add-cart styleaddcartshop"></i>
+                                        </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- link js -->
+    <script src="indexapp.js"></script>
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2024 Mi Sitio Web con fines educativos. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

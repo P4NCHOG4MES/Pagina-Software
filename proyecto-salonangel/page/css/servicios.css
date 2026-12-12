@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+#servicios {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.servicio {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+.servicio img {
+    width: 100%;
+    height: auto;
+    border-bottom: 1px solid #ccc;
+}
+
+.descripcion-servicio {
+    padding: 20px;
+}
+
+.descripcion-servicio h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+.descripcion-servicio ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.descripcion-servicio ul li {
+    list-style-type: disc;
+    margin-bottom: 8px;
+    color: #666;
+}

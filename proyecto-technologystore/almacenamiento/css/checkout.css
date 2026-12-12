@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* cabecera */
+header{
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 10%;
+}
+
+header nav{
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+header nav a{
+    color: white;
+    text-decoration: none;
+}
+
+header nav a:hover{
+    color: black;
+}
+
+header nav:hover{
+    background-color: white;
+}
+
+/* fin "cabecera" */
+
+/* productos */
+
+.container{
+    display: flex;
+    width: 90%;
+    margin-left: 50px;
+    margin-right: 50px;
+    height: 30px;
+    margin-top: 50px;
+    border: 2px solid red;
+}
+
+.container div{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenedor2 {
+    display: flex;
+    width: 90%;
+    margin-left: 50px;
+    margin-right: 50px;    
+    height: auto;
+    padding: 10px;
+    border: 2px solid;
+}
+
+.contenedor2 div{
+    width: 20%;
+    height: 100%;
+    border: 1px solid;
+}
+
+.productos{
+    display: flex;
+}
+/* fin "productos" */
