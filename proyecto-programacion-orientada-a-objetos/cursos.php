@@ -20,7 +20,7 @@
 <section class="info-container">
     <div class="info-content">
       <img src="imgs/robot.png" width="200px" height="200px" alt="Imagen ilustrativa" class="info-image">
-      <h2>Gracias por iniciar sesión, a continuación, te dejo 3 videos que te ayudaran a resolver los cuestionarios de Google Forms, miralos atentamente y contesta. <br>¡SUERTE!</br></h2>
+      <h2>Gracias por iniciar sesión, a continuación, te dejo 3 videos que te ayudaran a resolver los cuestionarios de Google Forms, miralos atentamente y contesta. <br>¡SUERTE!</h2>
     </div>
   </section>
 
@@ -48,8 +48,6 @@
         </div>
         <a href="https://forms.gle/Sj11oMMqrzncEU1M8" class="boton" target="_blank">IR AL CUESTIONARIO</a>
     </div>
-</div>
-
 </div>
 
 </body>

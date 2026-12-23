@@ -9,6 +9,11 @@ if (isset($_GET["id"])) {
     $sentenciaSQL->execute();
     $Blogs = $sentenciaSQL->fetch(PDO::FETCH_ASSOC);
 }
+if (empty($Blogs)) {
+    echo '<div class="container mt-4"><p>Publicación no encontrada.</p><a href="blogspublicados.php">Volver</a></div>';
+    include("pie.php");
+    exit;
+}
 ?>
 
 <!DOCTYPE html>
@@ -35,11 +40,7 @@ if (isset($_GET["id"])) {
     <div class="content-section">
         <p class="text-justify text">
             <?php
-            $contenido = $Blogs["contenido"];
-            $lineas = explode(PHP_EOL, $contenido);
-            foreach ($lineas as $linea) {
-                echo nl2br($linea);
-            }
+            echo nl2br(preg_replace('/<br\s*\/?>/i', '', (string)$Blogs["contenido"]));
             ?>
         </p>
     </div>

@@ -6,7 +6,7 @@ include("bd.php");
 // Inicializar variables con valores predeterminados o de entrada
 $txtID = (isset($_POST["txtID"])) ? $_POST["txtID"] : "";
 $txtTitulo = (isset($_POST["txtTitulo"])) ? $_POST["txtTitulo"] : "";
-$txtContenido = (isset($_POST["txtContenido"])) ? nl2br($_POST["txtContenido"]) : "";
+$txtContenido = (isset($_POST["txtContenido"])) ? $_POST["txtContenido"] : "";
 $txtPortada = (isset($_FILES["txtPortada"]["name"])) ? $_FILES["txtPortada"]["name"] : "";
 $txtCategoria = (isset($_POST["txtCategoria"])) ? $_POST["txtCategoria"] : "";
 $txtVideoURL = (isset($_POST["txtVideoURL"])) ? $_POST["txtVideoURL"] : "";
@@ -77,7 +77,7 @@ $sentenciaSQL = $conexion->prepare("UPDATE aprende_uml_publicaciones SET titulo=
             move_uploaded_file($tmpPortada, "imagenes/" . $nombreArchivoPortada);
             $sentenciaSQL->bindParam(":portada", $nombreArchivoPortada);
         } else {
-            $sentenciaSQL->bindParam(":portada", "default.jpg");
+            $sentenciaSQL->bindValue(":portada", "default.jpg");
         }
 
         // Ejecutar la consulta
@@ -145,20 +145,20 @@ $listaPublicaciones = $sentenciaSQLPublicaciones->fetchAll(PDO::FETCH_ASSOC);
                 <form method="POST" enctype="multipart/form-data">
                     <div class="form-group">
                         <label for="txtID">ID:</label>
-                        <input type="text" readonly class="form-control" value="<?php echo $txtID; ?>" name="txtID" id="txtID" placeholder="ID">
-                        <input type="hidden" name="txtIDOriginal" value="<?php echo $txtID; ?>">
+                        <input type="text" readonly class="form-control" value="<?php echo htmlspecialchars((string)$txtID); ?>" name="txtID" id="txtID" placeholder="ID">
+                        <input type="hidden" name="txtIDOriginal" value="<?php echo htmlspecialchars((string)$txtID); ?>">
                     </div>
                     <div class="form-group">
                         <label for="txtTitulo">Título:</label>
-                        <input type="text" required class="form-control" value="<?php echo $txtTitulo; ?>" name="txtTitulo" id="txtTitulo" placeholder="Título de la publicación">
+                        <input type="text" required class="form-control" value="<?php echo htmlspecialchars((string)$txtTitulo); ?>" name="txtTitulo" id="txtTitulo" placeholder="Título de la publicación">
                     </div>
                     <div class="form-group">
                         <label for="txtVideoURL">URL de Vídeo:</label>
-                        <input type="text" required class="form-control" value="<?php echo $txtVideoURL; ?>" name="txtVideoURL" id="txtVideoURL" placeholder="URL del vídeo">
+                        <input type="text" class="form-control" value="<?php echo htmlspecialchars((string)$txtVideoURL); ?>" name="txtVideoURL" id="txtVideoURL" placeholder="URL del vídeo">
                     </div>
                     <div class="form-group">
                         <label for="txtContenido">Contenido:</label>
-                        <textarea type="text" required class="form-control" name="txtContenido" id="txtContenido" rows="6"><?php echo $txtContenido; ?></textarea>
+                        <textarea type="text" required class="form-control" name="txtContenido" id="txtContenido" rows="6"><?php echo htmlspecialchars(preg_replace('/<br\s*\/?>/i', '', (string)$txtContenido)); ?></textarea>
                     </div>
                     <div class="form-group">
                         <label for="txtPortada">Portada:</label>
@@ -216,7 +216,7 @@ $listaPublicaciones = $sentenciaSQLPublicaciones->fetchAll(PDO::FETCH_ASSOC);
                         <tr>
                             <td><?php echo $publicacion["id"]; ?></td>
                             <td><?php echo $publicacion["titulo"]; ?></td>
-                            <td><?php echo $publicacion["contenido"]; ?></td>
+                            <td><?php echo nl2br(preg_replace('/<br\s*\/?>/i', '', (string)$publicacion["contenido"])); ?></td>
                             <td>
                                 <img src="imagenes/<?php echo $publicacion["portada"]; ?>" width="80" alt="">
                             </td>

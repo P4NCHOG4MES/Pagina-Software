@@ -92,7 +92,7 @@ $sentenciaSQL = $conexion->prepare("UPDATE aprende_uml_libros SET titulo=:titulo
             move_uploaded_file($tmpPortada, "libros/" . $nombreArchivoPortada);
             $sentenciaSQL->bindParam(":portada", $nombreArchivoPortada);
         } else {
-            $sentenciaSQL->bindParam(":portada", "imagen.jpg");
+            $sentenciaSQL->bindValue(":portada", "imagen.jpg");
         }
 
         if ($_FILES["txtPDF"]["name"] != "") {
@@ -102,7 +102,7 @@ $sentenciaSQL = $conexion->prepare("UPDATE aprende_uml_libros SET titulo=:titulo
             move_uploaded_file($tmpPDF, "pdf/" . $nombreArchivoPDF);
             $sentenciaSQL->bindParam(":pdf", $nombreArchivoPDF);
         } else {
-            $sentenciaSQL->bindParam(":pdf", "libro.pdf");
+            $sentenciaSQL->bindValue(":pdf", "libro.pdf");
         }
 
         $sentenciaSQL->execute();
@@ -182,20 +182,20 @@ $listaLibros = $sentenciaSQL->fetchAll(PDO::FETCH_ASSOC);
                 <form method="POST" enctype="multipart/form-data">
                     <div class="form-group">
                         <label for="txtID">ID:</label>
-                        <input type="text" readonly class="form-control" value="<?php echo $txtID; ?>" name="txtID" id="txtID" placeholder="ID">
-                        <input type="hidden" name="txtIDOriginal" value="<?php echo $txtID; ?>">
+                        <input type="text" readonly class="form-control" value="<?php echo htmlspecialchars((string)$txtID); ?>" name="txtID" id="txtID" placeholder="ID">
+                        <input type="hidden" name="txtIDOriginal" value="<?php echo htmlspecialchars((string)$txtID); ?>">
                     </div>
                     <div class="form-group">
                         <label for="txtTitulo">Título:</label>
-                        <input type="text" required class="form-control" value="<?php echo $txtTitulo; ?>" name="txtTitulo" id="txtTitulo" placeholder="Título del libro">
+                        <input type="text" required class="form-control" value="<?php echo htmlspecialchars((string)$txtTitulo); ?>" name="txtTitulo" id="txtTitulo" placeholder="Título del libro">
                     </div>
                     <div class="form-group">
                         <label for="txtDescripcion">Descripción:</label>
-                        <textarea class="form-control" name="txtDescripcion" id="txtDescripcion" rows="4"><?php echo $txtDescripcion; ?></textarea>
+                        <textarea class="form-control" name="txtDescripcion" id="txtDescripcion" rows="4"><?php echo htmlspecialchars((string)$txtDescripcion); ?></textarea>
                     </div>
                     <div class="form-group">
                         <label for="txtFecha">Fecha de Publicación:</label>
-                        <input type="date" required class="form-control" value="<?php echo $txtFecha; ?>" name="txtFecha" id="txtFecha">
+                        <input type="date" required class="form-control" value="<?php echo htmlspecialchars((string)$txtFecha); ?>" name="txtFecha" id="txtFecha">
                     </div>
                     <div class="form-group">
                         <label for="txtPortada">Portada:</label>
@@ -229,7 +229,7 @@ $listaLibros = $sentenciaSQL->fetchAll(PDO::FETCH_ASSOC);
                     </div>
                     <div class="form-group">
                         <label for="txtAutor">Autor:</label>
-                        <input type="text" required class="form-control" value="<?php echo $txtAutor; ?>" name="txtAutor" id="txtAutor" placeholder="Autor del libro">
+                        <input type="text" required class="form-control" value="<?php echo htmlspecialchars((string)$txtAutor); ?>" name="txtAutor" id="txtAutor" placeholder="Autor del libro">
                     </div>
                     <div class="btn-group" role="group" aria-label="">
                         <button type="submit" name="accion" <?php echo ($accion == "Seleccionar") ? "disabled" : ""; ?> value="Agregar" class="btn btn-success">Agregar</button>

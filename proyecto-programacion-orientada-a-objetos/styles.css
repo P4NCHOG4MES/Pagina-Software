@@ -163,7 +163,7 @@ body {
   }
   
   /* Estilos para el selector de experiencia */
-  #experience {
+  .survey select {
     padding: 1px;
     border: 1px solid #ccc;
     border-radius: 20px;
@@ -174,7 +174,7 @@ body {
   }
   
   /* Estilos para las opciones del selector */
-  #experience option {
+  .survey select option {
     background-color: #f9f9f9;
     color: #333;
     padding: 8px;

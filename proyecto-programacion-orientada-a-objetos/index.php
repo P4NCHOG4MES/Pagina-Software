@@ -1,3 +1,12 @@
+<?php
+session_start();
+
+// Verificar si existe un mensaje de registro exitoso
+if (isset($_SESSION['registro_exitoso']) && $_SESSION['registro_exitoso']) {
+    $registro_exitoso = true;
+    unset($_SESSION['registro_exitoso']); // Limpiar la variable de sesión
+}
+?>
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -22,15 +31,7 @@
     <div id="search-results"></div>
   </nav>
 </header>
-<?php
-session_start();
-
-// Verificar si existe un mensaje de registro exitoso
-if (isset($_SESSION['registro_exitoso']) && $_SESSION['registro_exitoso']) {
-    echo '<div class="mensaje-exito"></div>';
-    unset($_SESSION['registro_exitoso']); // Limpiar la variable de sesión
-}
-?>
+<?php if (!empty($registro_exitoso)) { echo '<div class="mensaje-exito"></div>'; } ?>
 
 <section class="info-container">
     <div class="info-content">
@@ -102,43 +103,44 @@ if (isset($_SESSION['registro_exitoso']) && $_SESSION['registro_exitoso']) {
       <form id="poo-survey">
         <fieldset>
           <legend>Preguntas.</legend>
-          <label for="experience">Selecciona tu edad:</label><br>
-          <select id="experience" name="experience">
-            <option value="edad">15</option>
-            <option value="edad">16</option>
-            <option value="edad">17</option>
-            <option value="edad">18 o más.</option>
+          <label for="edad">Selecciona tu edad:</label><br>
+          <select id="edad" name="edad">
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18 o más.</option>
 
           </select><br><br>
-          <label for="experience">¿Cuál es tu experiencia previa con POO?</label><br>
-          <select id="experience" name="experience">
+          <label for="poo">¿Cuál es tu experiencia previa con POO?</label><br>
+          <select id="poo" name="poo">
             <option value="beginner">Principiante</option>
             <option value="intermediate">Intermedio</option>
             <option value="advanced">Avanzado</option>
           </select><br><br>
 
-          <label for="experience">¿Cuál es tu experiencia previa con HTML?</label><br>
-          <select id="experience" name="experience">
+          <label for="html">¿Cuál es tu experiencia previa con HTML?</label><br>
+          <select id="html" name="html">
             <option value="beginner">Principiante</option>
             <option value="intermediate">Intermedio</option>
             <option value="advanced">Avanzado</option>
           </select><br><br>
 
-          <label for="experience">¿Cuál es tu experiencia previa con CSS?</label><br>
-          <select id="experience" name="experience">
+          <label for="css">¿Cuál es tu experiencia previa con CSS?</label><br>
+          <select id="css" name="css">
             <option value="beginner">Principiante</option>
             <option value="intermediate">Intermedio</option>
             <option value="advanced">Avanzado</option>
           </select><br><br>
 
-          <label for="experience">¿Cuál es tu experiencia previa con JavaScript?</label><br>
-          <select id="experience" name="experience">
+          <label for="javascript">¿Cuál es tu experiencia previa con JavaScript?</label><br>
+          <select id="javascript" name="javascript">
             <option value="beginner">Principiante</option>
             <option value="intermediate">Intermedio</option>
             <option value="advanced">Avanzado</option>
           </select><br><br>
 
           <input type="submit" value="Enviar" class="submit-button">
+          <p id="survey-message" role="status"></p>
         </fieldset>
       </form>
     </div>
@@ -146,7 +148,7 @@ if (isset($_SESSION['registro_exitoso']) && $_SESSION['registro_exitoso']) {
 
   <footer class="main-footer">
     <div class="social-icons">
-      <a href="https://wa.me/tunumero"><img src="imgs/wa.png"  alt="WhatsApp"></a>
+      <a href="https://wa.me/50370709234"><img src="imgs/wa.png"  alt="WhatsApp"></a>
       <a href="https://www.facebook.com/tupagina"><img src="imgs/fa.png" alt="Facebook"></a>
       <a href="https://www.instagram.com/tuinstagram"><img src="imgs/ig.png" alt="Instagram"></a>
     </div>

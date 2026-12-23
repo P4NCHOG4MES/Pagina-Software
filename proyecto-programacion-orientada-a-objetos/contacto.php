@@ -16,6 +16,7 @@
           <a href="inicioregistro.php">
             <img src="imgs/user.png" width="40" height="40" alt="Inicia sesión">
           </a>
+        </nav>
       </header>
 
     <div class="contact-container">

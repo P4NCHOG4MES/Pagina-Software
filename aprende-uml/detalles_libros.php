@@ -9,6 +9,11 @@ if (isset($_GET["id"])) {
     $sentenciaSQL->execute();
     $libros = $sentenciaSQL->fetch(PDO::FETCH_ASSOC);
 }
+if (empty($libros)) {
+    echo '<div class="container mt-4"><p>Libro no encontrado.</p><a href="librospublicados.php">Volver</a></div>';
+    include("pie.php");
+    exit;
+}
 ?>
 
 <!DOCTYPE html>
@@ -112,7 +117,7 @@ body {
                             <p class="text"><?php echo $libros["fecha"]; ?></p>
                             <h5 class="highlight-text">Categoría</h5>
                             <p class="text"><?php echo $libros["categoria"]; ?></p>
-                            <a class="btn btn-success animate-fade-in" href="pdf/<?php echo $libros['pdf']; ?>" target="_blank" role="button">Leer</a>
+                            <?php if (is_file(__DIR__ . '/pdf/' . $libros['pdf'])) { ?><a class="btn btn-success animate-fade-in" href="pdf/<?php echo rawurlencode($libros['pdf']); ?>" target="_blank" role="button">Leer</a><?php } else { ?><p class="text">PDF no disponible.</p><?php } ?>
                         </div>
                     </div>
                 </div>

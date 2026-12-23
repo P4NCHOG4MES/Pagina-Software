@@ -40,11 +40,15 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  padding: 20px;
 }
 
 .form {
+  display: grid;
+  grid-template-columns: 100%;
   width: 500px;
+  max-width: 100%;
+  box-sizing: border-box;
   background: #fff;
   border-radius: 20px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -53,6 +57,7 @@ body {
 }
 
 .form-toggle {
+  grid-row: 2;
   display: flex;
   justify-content: space-around; /* Alinea los botones en el formulario */
   margin-bottom: 20px;
@@ -98,10 +103,19 @@ h2 {
 }
 
 .input-group {
+  grid-column: 1;
+  grid-row: 3;
+  visibility: hidden;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 100%;
   transition: 0.5s;
   transform: translateX(100%);
+}
+
+.mensaje-error {
+  grid-row: 1;
+  color: #c0392b;
+  text-align: center;
 }
